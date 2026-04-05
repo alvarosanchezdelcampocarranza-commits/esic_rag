@@ -1,0 +1,4034 @@
+[
+    {
+        "url": "https://www.dia.es/carnes/pollo/p/50844",
+        "titulo": "Pechuga de pollo corte fino Selección de Dia 600 g aprox.",
+        "descripcion": "",
+        "categorias": [
+            "Pollo"
+        ],
+        "precio_total": 5.27,
+        "valores_nutricionales_100_g": {
+            "energia": "99kcal",
+            "grasas": "1,6g",
+            "hidratos": "0,5g",
+            "azucares": "0,5g",
+            "proteinas": "21g",
+            "sal": "0,16g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/carnes/pollo/p/275700",
+        "titulo": "Longaniza de pollo Selección de Dia 400 g",
+        "descripcion": "",
+        "categorias": [
+            "Pollo"
+        ],
+        "precio_total": 2.99,
+        "valores_nutricionales_100_g": {
+            "energia": "155kcal",
+            "grasas": "10,4g",
+            "hidratos": "0,5g",
+            "azucares": "0,5g",
+            "proteinas": "14,8g",
+            "sal": "1,48g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/carnes/pollo/p/4211",
+        "titulo": "Jamoncitos de pollo Selección de Dia 950 g aprox.",
+        "descripcion": "",
+        "categorias": [
+            "Pollo"
+        ],
+        "precio_total": 3.6,
+        "valores_nutricionales_100_g": {
+            "energia": "117kcal",
+            "grasas": "2,9g",
+            "hidratos": "0,5g",
+            "azucares": "0,5g",
+            "proteinas": "22,2g",
+            "sal": "0,16g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/carnes/pollo/p/21977",
+        "titulo": "Pechugas fileteadas Selección de Dia 650 g aprox.",
+        "descripcion": "",
+        "categorias": [
+            "Pollo"
+        ],
+        "precio_total": 5.19,
+        "valores_nutricionales_100_g": {
+            "energia": "99kcal",
+            "grasas": "1,6g",
+            "hidratos": "0,5g",
+            "azucares": "0,5g",
+            "proteinas": "21g",
+            "sal": "0,16g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/carnes/pollo/p/266078",
+        "titulo": "Solomillos de pollo empanado Selección de Dia 600 g aprox.",
+        "descripcion": "",
+        "categorias": [
+            "Pollo"
+        ],
+        "precio_total": 5.39,
+        "valores_nutricionales_100_g": {
+            "energia": "135kcal",
+            "grasas": "3,3g",
+            "hidratos": "9,8g",
+            "azucares": "0,3g",
+            "proteinas": "16,3g",
+            "sal": "1,28g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/carnes/pollo/p/41736",
+        "titulo": "Filetes de contramuslo de pollo Selección de Dia 600 g aprox.",
+        "descripcion": "",
+        "categorias": [
+            "Pollo"
+        ],
+        "precio_total": 4.19,
+        "valores_nutricionales_100_g": {
+            "energia": "116kcal",
+            "grasas": "4,1g",
+            "hidratos": "0g",
+            "azucares": "0g",
+            "proteinas": "20g",
+            "sal": "0,24g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/carnes/pollo/p/261371",
+        "titulo": "Pechuga de pollo entera formato familiar Selección de Dia 1.3 Kg aprox.",
+        "descripcion": "",
+        "categorias": [
+            "Pollo"
+        ],
+        "precio_total": 8.44,
+        "valores_nutricionales_100_g": {
+            "energia": "99kcal",
+            "grasas": "1,6g",
+            "hidratos": "0,5g",
+            "azucares": "0,5g",
+            "proteinas": "21g",
+            "sal": "0,16g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/carnes/vacuno/p/277913",
+        "titulo": "Medallón de vacuno Selección de Dia 320 g aprox.",
+        "descripcion": "",
+        "categorias": [
+            "Vacuno"
+        ],
+        "precio_total": 7.04,
+        "valores_nutricionales_100_g": {
+            "energia": "97kcal",
+            "grasas": "1,1g",
+            "hidratos": "0g",
+            "azucares": "0g",
+            "proteinas": "22g",
+            "sal": "0,1g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/platos-preparados-y-pizzas/listos-para-comer/p/304837",
+        "titulo": "Stear tartar Casa de vacas 180 g",
+        "descripcion": "",
+        "categorias": [
+            "Vacuno"
+        ],
+        "precio_total": 9.99,
+        "valores_nutricionales_100_g": {
+            "energia": "435kcal",
+            "grasas": "33,6g",
+            "hidratos": "1,3g",
+            "azucares": "1,2g",
+            "proteinas": "31g",
+            "sal": "210 g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/carnes/vacuno/p/276318",
+        "titulo": "Carne de vacuno en tacos Selección de Dia 550 g aprox.",
+        "descripcion": "",
+        "categorias": [
+            "Vacuno"
+        ],
+        "precio_total": 9.07,
+        "valores_nutricionales_100_g": {
+            "energia": "155kcal",
+            "grasas": "8,4g",
+            "hidratos": "0,1g",
+            "azucares": "0,1g",
+            "proteinas": "20g",
+            "sal": "0,1g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/carnes/vacuno/p/170629",
+        "titulo": "Escalopines de vacuno Selección de Dia 420 g aprox.",
+        "descripcion": "",
+        "categorias": [
+            "Vacuno"
+        ],
+        "precio_total": 7.98,
+        "valores_nutricionales_100_g": {
+            "energia": "125kcal",
+            "grasas": "4,3g",
+            "hidratos": "0,1g",
+            "azucares": "0,1g",
+            "proteinas": "21,5g",
+            "sal": "0,01g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/carnes/vacuno/p/181288",
+        "titulo": "Filete 1º de vacuno Selección de Dia 480 g aprox.",
+        "descripcion": "",
+        "categorias": [
+            "Vacuno"
+        ],
+        "precio_total": 9.21,
+        "valores_nutricionales_100_g": {
+            "energia": "125kcal",
+            "grasas": "4,3g",
+            "hidratos": "0,1g",
+            "azucares": "0,1g",
+            "proteinas": "21,5g",
+            "sal": "0,1g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/carnes/pavo/p/147147",
+        "titulo": "Chuletas de pavo al ajillo Selección de Dia 650 g aprox.",
+        "descripcion": "",
+        "categorias": [
+            "Pavo"
+        ],
+        "precio_total": 4.87,
+        "valores_nutricionales_100_g": {
+            "energia": "92kcal",
+            "grasas": "2,3g",
+            "hidratos": "0g",
+            "azucares": "0g",
+            "proteinas": "17,9g",
+            "sal": "0,93g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/carnes/pavo/p/71825",
+        "titulo": "Fiambre de pechuga de pavo adobada Serrano 240 g",
+        "descripcion": "",
+        "categorias": [
+            "Pavo"
+        ],
+        "precio_total": 2.49,
+        "valores_nutricionales_100_g": {
+            "energia": "98kcal",
+            "grasas": "2g",
+            "hidratos": "8g",
+            "azucares": "1,8g",
+            "proteinas": "12g",
+            "sal": "2,6g",
+            "fibra": "5g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/carnes/pavo/p/186193",
+        "titulo": "Pechuga de pavo fileteada al pimentón Selección de Dia 620 g aprox.",
+        "descripcion": "",
+        "categorias": [
+            "Pavo"
+        ],
+        "precio_total": 5.57,
+        "valores_nutricionales_100_g": {
+            "energia": "104kcal",
+            "grasas": "1g",
+            "hidratos": "3,2g",
+            "azucares": "0g",
+            "proteinas": "20,3g",
+            "sal": "1,57g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/carnes/pavo/p/71826",
+        "titulo": "Fiambre de lomo de pavo Serrano 240 g",
+        "descripcion": "",
+        "categorias": [
+            "Pavo"
+        ],
+        "precio_total": 2.39,
+        "valores_nutricionales_100_g": {
+            "energia": "103kcal",
+            "grasas": "2g",
+            "hidratos": "10g",
+            "azucares": "1,8g",
+            "proteinas": "11g",
+            "sal": "2,6g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/carnes/pavo/p/261350",
+        "titulo": "Solomillo de pavo Selección de Dia 500 g aprox.",
+        "descripcion": "",
+        "categorias": [
+            "Pavo"
+        ],
+        "precio_total": 4.25,
+        "valores_nutricionales_100_g": {
+            "energia": "109kcal",
+            "grasas": "1,2g",
+            "hidratos": "0g",
+            "azucares": "0g",
+            "proteinas": "24,5g",
+            "sal": "0,14g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/carnes/hamburguesas-carne-picada-y-albondigas/p/297329",
+        "titulo": "Albóndigas de pollo Selección de Dia 420 g",
+        "descripcion": "",
+        "categorias": [
+            "Hamburguesas"
+        ],
+        "precio_total": 3.79,
+        "valores_nutricionales_100_g": {
+            "energia": "181kcal",
+            "grasas": "11,5g",
+            "hidratos": "1,7g",
+            "azucares": "0,1g",
+            "proteinas": "16,9g",
+            "sal": "1,24g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/carnes/hamburguesas-carne-picada-y-albondigas/p/309622",
+        "titulo": "Burger Maestra 99% Selección de Dia 150 g",
+        "descripcion": "",
+        "categorias": [
+            "Hamburguesas"
+        ],
+        "precio_total": 3.49,
+        "valores_nutricionales_100_g": {
+            "energia": "200kcal",
+            "grasas": "19g",
+            "hidratos": "0,5g",
+            "azucares": "0,5g",
+            "proteinas": "19g",
+            "sal": "0,67g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/carnes/hamburguesas-carne-picada-y-albondigas/p/271754",
+        "titulo": "Albóndigas de cerdo Selección de Dia 400 g",
+        "descripcion": "",
+        "categorias": [
+            "Hamburguesas"
+        ],
+        "precio_total": 2.49,
+        "valores_nutricionales_100_g": {
+            "energia": "267kcal",
+            "grasas": "21,7g",
+            "hidratos": "3,5g",
+            "azucares": "1,5g",
+            "proteinas": "14,4g",
+            "sal": "2,5g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/carnes/hamburguesas-carne-picada-y-albondigas/p/288198",
+        "titulo": "Burger crunchy de pollo Selección de Dia 240 g",
+        "descripcion": "",
+        "categorias": [
+            "Hamburguesas"
+        ],
+        "precio_total": 1.99,
+        "valores_nutricionales_100_g": {
+            "energia": "225kcal",
+            "grasas": "10,1g",
+            "hidratos": "19,5g",
+            "azucares": "0,8g",
+            "proteinas": "14,1g",
+            "sal": "1,6g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/carnes/hamburguesas-carne-picada-y-albondigas/p/261241",
+        "titulo": "Carne picada de vacuno y cerdo Selección de Dia 500 g",
+        "descripcion": "",
+        "categorias": [
+            "Hamburguesas"
+        ],
+        "precio_total": 500.0,
+        "valores_nutricionales_100_g": {
+            "energia": "209kcal",
+            "grasas": "15g",
+            "hidratos": "0,5g",
+            "azucares": "0,5g",
+            "proteinas": "18g",
+            "sal": "0,3g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/carnes/hamburguesas-carne-picada-y-albondigas/p/244789",
+        "titulo": "Burger de cerdo y vacuno 6 unidades Selección de Dia 540 g",
+        "descripcion": "",
+        "categorias": [
+            "Hamburguesas"
+        ],
+        "precio_total": 4.69,
+        "valores_nutricionales_100_g": {
+            "energia": "190kcal",
+            "grasas": "16g",
+            "hidratos": "0,75g",
+            "azucares": "0,75g",
+            "proteinas": "16g",
+            "sal": "1,7g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/carnes/hamburguesas-carne-picada-y-albondigas/p/272306",
+        "titulo": "Burger BIO Selección de Dia 240 g",
+        "descripcion": "",
+        "categorias": [
+            "Hamburguesas"
+        ],
+        "precio_total": 3.99,
+        "valores_nutricionales_100_g": {
+            "energia": "174kcal",
+            "grasas": "11,1g",
+            "hidratos": "0,4g",
+            "azucares": "0,1g",
+            "proteinas": "19,2g",
+            "sal": "1,08g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/carnes/hamburguesas-carne-picada-y-albondigas/p/261374",
+        "titulo": "Burger de pollo 6 unidades Selección de Dia 540 g",
+        "descripcion": "",
+        "categorias": [
+            "Hamburguesas"
+        ],
+        "precio_total": 3.99,
+        "valores_nutricionales_100_g": {
+            "energia": "144kcal",
+            "grasas": "8,3g",
+            "hidratos": "1,1g",
+            "azucares": "0,5g",
+            "proteinas": "16,1g",
+            "sal": "1,4g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/carnes/hamburguesas-carne-picada-y-albondigas/p/261238",
+        "titulo": "Carne picada de cerdo Selección de Dia 500 g",
+        "descripcion": "",
+        "categorias": [
+            "Hamburguesas"
+        ],
+        "precio_total": 2.79,
+        "valores_nutricionales_100_g": {
+            "energia": "212kcal",
+            "grasas": "16g",
+            "hidratos": "1g",
+            "azucares": "0,6g",
+            "proteinas": "16g",
+            "sal": "0,4g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/carnes/hamburguesas-carne-picada-y-albondigas/p/261242",
+        "titulo": "Carne picada de vacuno y cerdo Selección de Dia 900 g",
+        "descripcion": "",
+        "categorias": [
+            "Hamburguesas"
+        ],
+        "precio_total": 7.79,
+        "valores_nutricionales_100_g": {
+            "energia": "209kcal",
+            "grasas": "15g",
+            "hidratos": "0,5g",
+            "azucares": "0,5g",
+            "proteinas": "18g",
+            "sal": "0,3g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/yogures-bifidus-y-colesterol/p/252335",
+        "titulo": "Bífidus con nueces y cereales doble 0% Dia pack 4 x 125 g",
+        "descripcion": "",
+        "categorias": [
+            "Yogur natura"
+        ],
+        "precio_total": 1.29,
+        "valores_nutricionales_100_g": {
+            "energia": "56kcal",
+            "grasas": "0,3g",
+            "hidratos": "7,7g",
+            "azucares": "6,4g",
+            "proteinas": "4,8g",
+            "sal": "0,12g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/yogures-naturales-y-desnatados/p/272536",
+        "titulo": "Yogur natural Dia Láctea pack 8 x 125 g",
+        "descripcion": "",
+        "categorias": [
+            "Yogur natura"
+        ],
+        "precio_total": 1.33,
+        "valores_nutricionales_100_g": {
+            "energia": "62kcal",
+            "grasas": "3,5g",
+            "hidratos": "4,3g",
+            "azucares": "4,3g",
+            "proteinas": "3,3g",
+            "sal": "0,13g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/yogures-naturales-y-desnatados/p/307307",
+        "titulo": "Yogur natural de cabra Dia Láctea pack 2 x 125 g",
+        "descripcion": "",
+        "categorias": [
+            "Yogur natura"
+        ],
+        "precio_total": 1.59,
+        "valores_nutricionales_100_g": {
+            "energia": "85kcal",
+            "grasas": "4,9g",
+            "hidratos": "4,7g",
+            "azucares": "2,2g",
+            "proteinas": "4,2g",
+            "sal": "0,1g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/yogures-naturales-y-desnatados/p/128591",
+        "titulo": "Yogur natural desnatado Dia Láctea pack 6 x 125 g",
+        "descripcion": "",
+        "categorias": [
+            "Yogur natura"
+        ],
+        "precio_total": 0.99,
+        "valores_nutricionales_100_g": {
+            "energia": "39kcal",
+            "grasas": "0,1g",
+            "hidratos": "5,6g",
+            "azucares": "5,6g",
+            "proteinas": "3,9g",
+            "sal": "0,15g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/yogures-bifidus-y-colesterol/p/262835",
+        "titulo": "Bífidus con piña y coco doble 0% Dia pack 4 x 125 g",
+        "descripcion": "",
+        "categorias": [
+            "Yogur natura"
+        ],
+        "precio_total": 1.29,
+        "valores_nutricionales_100_g": {
+            "energia": "50kcal",
+            "grasas": "0,5g",
+            "hidratos": "6,7g",
+            "azucares": "6,1g",
+            "proteinas": "4,7g",
+            "sal": "0,17g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/yogures-naturales-y-desnatados/p/13963",
+        "titulo": "Yogur natural Danone pack 4 x 120 g",
+        "descripcion": "",
+        "categorias": [
+            "Yogur natura"
+        ],
+        "precio_total": 1.0,
+        "valores_nutricionales_100_g": {
+            "energia": "60kcal",
+            "grasas": "3,3g",
+            "hidratos": "4,3g",
+            "azucares": "4,3g",
+            "proteinas": "3,3g",
+            "sal": "0,11g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/yogures-naturales-y-desnatados/p/272538",
+        "titulo": "Yogur natural con azúcar de caña Dia Láctea pack 8 x 125 g",
+        "descripcion": "",
+        "categorias": [
+            "Yogur natura"
+        ],
+        "precio_total": 1.39,
+        "valores_nutricionales_100_g": {
+            "energia": "91kcal",
+            "grasas": "3,5g",
+            "hidratos": "11,6g",
+            "azucares": "11,6g",
+            "proteinas": "3,3g",
+            "sal": "0,13g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/yogures-naturales-y-desnatados/p/5684",
+        "titulo": "Yogur desnatado con frutas Dia Láctea pack 8 x 125 g",
+        "descripcion": "",
+        "categorias": [
+            "Yogur natura"
+        ],
+        "precio_total": 1.99,
+        "valores_nutricionales_100_g": {
+            "energia": "69kcal",
+            "grasas": "1g",
+            "hidratos": "12,2g",
+            "azucares": "12,2g",
+            "proteinas": "2,7g",
+            "sal": "0,1g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/yogures-naturales-y-desnatados/p/145652",
+        "titulo": "Yogur desnatado sabor limón, fresa y piña Dia Láctea pack 6 x 125 g",
+        "descripcion": "",
+        "categorias": [
+            "Yogur natura"
+        ],
+        "precio_total": 1.29,
+        "valores_nutricionales_100_g": {
+            "energia": "39kcal",
+            "grasas": "0,1g",
+            "hidratos": "5,6g",
+            "azucares": "5,6g",
+            "proteinas": "3,9g",
+            "sal": "0,15g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/yogures-naturales-y-desnatados/p/128592",
+        "titulo": "Yogur natural desnatado edulcorado Dia Láctea pack 6 x 125 g",
+        "descripcion": "",
+        "categorias": [
+            "Yogur natura"
+        ],
+        "precio_total": 0.99,
+        "valores_nutricionales_100_g": {
+            "energia": "39kcal",
+            "grasas": "0,1g",
+            "hidratos": "5,6g",
+            "azucares": "5,6g",
+            "proteinas": "3,9g",
+            "sal": "0,15g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/yogures-de-sabores-y-frutas/p/132719",
+        "titulo": "Yogur con Smarties Nestlé pack 2 x 128 g",
+        "descripcion": "",
+        "categorias": [
+            "Yogur fresa"
+        ],
+        "precio_total": 1.95,
+        "valores_nutricionales_100_g": {
+            "energia": "120kcal",
+            "grasas": "4,6g",
+            "hidratos": "15,2g",
+            "azucares": "14,4g",
+            "proteinas": "4,3g",
+            "sal": "0,17g",
+            "fibra": "0,2g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/yogures-de-sabores-y-frutas/p/14277",
+        "titulo": "Yogur con frutas Dia Láctea pack 8 x 125 g",
+        "descripcion": "",
+        "categorias": [
+            "Yogur fresa"
+        ],
+        "precio_total": 1.99,
+        "valores_nutricionales_100_g": {
+            "energia": "62kcal",
+            "grasas": "3,5g",
+            "hidratos": "4,3g",
+            "azucares": "4,3g",
+            "proteinas": "3,3g",
+            "sal": "0,13g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/yogures-de-sabores-y-frutas/p/295739",
+        "titulo": "Yogur cremoso con cereza y granola Dia Láctea vaso 230 g",
+        "descripcion": "",
+        "categorias": [
+            "Yogur fresa"
+        ],
+        "precio_total": 1.49,
+        "valores_nutricionales_100_g": {
+            "energia": "147kcal",
+            "grasas": "5,8g",
+            "hidratos": "20,3g",
+            "azucares": "13,4g",
+            "proteinas": "2,9g",
+            "sal": "0,13g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/yogures-de-sabores-y-frutas/p/100604",
+        "titulo": "Yogur sabores Dia Láctea pack 16 x 125 g",
+        "descripcion": "",
+        "categorias": [
+            "Yogur fresa"
+        ],
+        "precio_total": 2.4,
+        "valores_nutricionales_100_g": {
+            "energia": "75kcal",
+            "grasas": "1,9g",
+            "hidratos": "11,3g",
+            "azucares": "11,3g",
+            "proteinas": "3,1g",
+            "sal": "0,1g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/yogures-de-sabores-y-frutas/p/187603",
+        "titulo": "Yogur sabor coco, fresa, frutos del bosque y macedonia Danone pack 8 x 120 g",
+        "descripcion": "",
+        "categorias": [
+            "Yogur fresa"
+        ],
+        "precio_total": 1.99,
+        "valores_nutricionales_100_g": {
+            "energia": "72kcal",
+            "grasas": "2,2g",
+            "hidratos": "10g",
+            "azucares": "10g",
+            "proteinas": "3g",
+            "sal": "0,11g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/yogures-de-sabores-y-frutas/p/204988",
+        "titulo": "Yogur sabor macedonia Danone pack 4 x 120 g",
+        "descripcion": "",
+        "categorias": [
+            "Yogur fresa"
+        ],
+        "precio_total": 1.0,
+        "valores_nutricionales_100_g": {
+            "azucares": "10g",
+            "energia": "72kcal",
+            "grasas": "2,2g",
+            "hidratos": "10g",
+            "proteinas": "3g",
+            "sal": "0,11g",
+            "fibra": "0g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/yogures-de-sabores-y-frutas/p/204986",
+        "titulo": "Yogur sabor coco Danone pack 4 x 125 g",
+        "descripcion": "",
+        "categorias": [
+            "Yogur fresa"
+        ],
+        "precio_total": 1.0,
+        "valores_nutricionales_100_g": {
+            "energia": "72kcal",
+            "grasas": "2,2g",
+            "hidratos": "10g",
+            "azucares": "10g",
+            "proteinas": "3g",
+            "sal": "0,11g",
+            "fibra": "0g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/yogures-de-sabores-y-frutas/p/204987",
+        "titulo": "Yogur sabor fresa Danone pack 4 x 120 g",
+        "descripcion": "",
+        "categorias": [
+            "Yogur fresa"
+        ],
+        "precio_total": 1.0,
+        "valores_nutricionales_100_g": {
+            "energia": "72kcal",
+            "grasas": "2,2g",
+            "hidratos": "10g",
+            "azucares": "10g",
+            "proteinas": "3g",
+            "sal": "0,11g",
+            "fibra": "0g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/yogures-de-sabores-y-frutas/p/72791",
+        "titulo": "Yogur sabor fresa y plátano Dia Láctea pack 8 x 125 g",
+        "descripcion": "",
+        "categorias": [
+            "Yogur fresa"
+        ],
+        "precio_total": 1.49,
+        "valores_nutricionales_100_g": {
+            "energia": "75kcal",
+            "grasas": "1,9g",
+            "hidratos": "11,3g",
+            "azucares": "11,3g",
+            "proteinas": "3,1g",
+            "sal": "0,1g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/yogures-de-sabores-y-frutas/p/204985",
+        "titulo": "Yogur sabor limón Danone pack 4 x 125 g",
+        "descripcion": "",
+        "categorias": [
+            "Yogur fresa"
+        ],
+        "precio_total": 1.0,
+        "valores_nutricionales_100_g": {
+            "energia": "72kcal",
+            "grasas": "2,2g",
+            "hidratos": "10g",
+            "azucares": "10g",
+            "proteinas": "3g",
+            "sal": "0,11g",
+            "fibra": "0g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/kefir-y-postres-vegetales/p/278516",
+        "titulo": "Postre de soja sabor mango sin azúcar Alpro vaso 400 g",
+        "descripcion": "",
+        "categorias": [
+            "Kefir"
+        ],
+        "precio_total": 2.59,
+        "valores_nutricionales_100_g": {
+            "energia": "61kcal",
+            "grasas": "2g",
+            "hidratos": "5,8g",
+            "azucares": "5,6g",
+            "proteinas": "3,7g",
+            "sal": "0,22g",
+            "fibra": "1g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/kefir-y-postres-vegetales/p/307309",
+        "titulo": "Kéfir natural desnatado Dia Láctea pack 4 x 180 g",
+        "descripcion": "",
+        "categorias": [
+            "Kefir"
+        ],
+        "precio_total": 1.89,
+        "valores_nutricionales_100_g": {
+            "energia": "38kcal",
+            "grasas": "0,1g",
+            "hidratos": "5,6g",
+            "azucares": "5,6g",
+            "proteinas": "3,7g",
+            "sal": "0,13g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/kefir-y-postres-vegetales/p/119585",
+        "titulo": "Postre vegetal de soja con chocolate Dia Vegedia pack 4 x 100 g",
+        "descripcion": "",
+        "categorias": [
+            "Kefir"
+        ],
+        "precio_total": 1.55,
+        "valores_nutricionales_100_g": {
+            "energia": "109kcal",
+            "grasas": "2,1g",
+            "hidratos": "18g",
+            "azucares": "16g",
+            "proteinas": "3,4g",
+            "sal": "0,11g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/kefir-y-postres-vegetales/p/248783",
+        "titulo": "Postre natural de soja con coco Alpro vaso 400 g",
+        "descripcion": "",
+        "categorias": [
+            "Kefir"
+        ],
+        "precio_total": 2.29,
+        "valores_nutricionales_100_g": {
+            "energia": "54kcal",
+            "grasas": "2,8g",
+            "hidratos": "2,4g",
+            "azucares": "2,2g",
+            "proteinas": "3,9g",
+            "sal": "0,22g",
+            "fibra": "0,9g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/kefir-y-postres-vegetales/p/302721",
+        "titulo": "Kéfir cremoso suave Dia Láctea vaso 250 g",
+        "descripcion": "",
+        "categorias": [
+            "Kefir"
+        ],
+        "precio_total": 1.25,
+        "valores_nutricionales_100_g": {
+            "energia": "76kcal",
+            "grasas": "5g",
+            "hidratos": "3,4g",
+            "azucares": "2,1g",
+            "proteinas": "4,3g",
+            "sal": "0,08g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/kefir-y-postres-vegetales/p/308602",
+        "titulo": "Kéfir con arándanos Dia Láctea pack 4 x 125 g",
+        "descripcion": "",
+        "categorias": [
+            "Kefir"
+        ],
+        "precio_total": 1.75,
+        "valores_nutricionales_100_g": {
+            "energia": "79kcal",
+            "grasas": "3,2g",
+            "hidratos": "8,2g",
+            "azucares": "7,8g",
+            "proteinas": "4,1g",
+            "sal": "0,1g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/kefir-y-postres-vegetales/p/274988",
+        "titulo": "Postre vegetal de chocolate con cereza Dia Vegedia vaso 150 g",
+        "descripcion": "",
+        "categorias": [
+            "Kefir"
+        ],
+        "precio_total": 0.89,
+        "valores_nutricionales_100_g": {
+            "energia": "111kcal",
+            "grasas": "2,2g",
+            "hidratos": "21,7g",
+            "azucares": "14,4g",
+            "proteinas": "0,7g",
+            "sal": "0,12g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/kefir-y-postres-vegetales/p/260027",
+        "titulo": "Postre de soja sabor vainilla Alpro vaso 400 g",
+        "descripcion": "",
+        "categorias": [
+            "Kefir"
+        ],
+        "precio_total": 2.29,
+        "valores_nutricionales_100_g": {
+            "energia": "66kcal",
+            "grasas": "2,2g",
+            "hidratos": "7,5g",
+            "azucares": "7,5g",
+            "proteinas": "3,7g",
+            "sal": "0,2g",
+            "fibra": "0,9g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/kefir-y-postres-vegetales/p/274008",
+        "titulo": "Postre de soja con arándanos Alpro vaso 400 g",
+        "descripcion": "",
+        "categorias": [
+            "Kefir"
+        ],
+        "precio_total": 2.29,
+        "valores_nutricionales_100_g": {
+            "energia": "69kcal",
+            "grasas": "2,2g",
+            "hidratos": "8,1g",
+            "azucares": "7,9g",
+            "proteinas": "3,7g",
+            "sal": "0,16g",
+            "fibra": "1g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/kefir-y-postres-vegetales/p/253810",
+        "titulo": "Kéfir Dia Láctea botella 500 g",
+        "descripcion": "",
+        "categorias": [
+            "Kefir"
+        ],
+        "precio_total": 1.55,
+        "valores_nutricionales_100_g": {
+            "energia": "58kcal",
+            "grasas": "3,2g",
+            "hidratos": "4,1g",
+            "azucares": "4,1g",
+            "proteinas": "3,1g",
+            "sal": "0,13g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/301951",
+        "titulo": "Flan de queso Dia Caprichoso pack 2 x 100 g",
+        "descripcion": "",
+        "categorias": [
+            "Natillas y flanes"
+        ],
+        "precio_total": 1.09,
+        "valores_nutricionales_100_g": {
+            "energia": "156kcal",
+            "grasas": "6,3g",
+            "hidratos": "20g",
+            "azucares": "18g",
+            "proteinas": "4,7g",
+            "sal": "0,3g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/294947",
+        "titulo": "Natillas de chocolate Dia Caprichoso pack 4 x 125 g",
+        "descripcion": "",
+        "categorias": [
+            "Natillas y flanes"
+        ],
+        "precio_total": 1.05,
+        "valores_nutricionales_100_g": {
+            "energia": "126kcal",
+            "grasas": "3,1g",
+            "hidratos": "21,1g",
+            "azucares": "17g",
+            "proteinas": "3,5g",
+            "sal": "0,13g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/114672",
+        "titulo": "Natillas con galleta Reina pack 4 x 125 g",
+        "descripcion": "",
+        "categorias": [
+            "Natillas y flanes"
+        ],
+        "precio_total": 1.75,
+        "valores_nutricionales_100_g": {
+            "energia": "132kcal",
+            "grasas": "3,3g",
+            "hidratos": "23g",
+            "azucares": "18g",
+            "proteinas": "2,5g",
+            "sal": "0,17g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/76114",
+        "titulo": "Natillas de vainilla Danet pack 4 x 120 g",
+        "descripcion": "",
+        "categorias": [
+            "Natillas y flanes"
+        ],
+        "precio_total": 1.99,
+        "valores_nutricionales_100_g": {
+            "energia": "109kcal",
+            "grasas": "2,9g",
+            "hidratos": "17,7g",
+            "azucares": "14,8g",
+            "proteinas": "3,1g",
+            "sal": "0,13g",
+            "fibra": "0g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/105814",
+        "titulo": "Flan de vainilla Dia Caprichoso pack 6 x 100 g",
+        "descripcion": "",
+        "categorias": [
+            "Natillas y flanes"
+        ],
+        "precio_total": 1.15,
+        "valores_nutricionales_100_g": {
+            "energia": "99kcal",
+            "grasas": "1,6g",
+            "hidratos": "18,7g",
+            "azucares": "16,5g",
+            "proteinas": "2,4g",
+            "sal": "0,15g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/294946",
+        "titulo": "Natillas sabor vainilla Dia Caprichoso pack 4 x 125 g",
+        "descripcion": "",
+        "categorias": [
+            "Natillas y flanes"
+        ],
+        "precio_total": 1.05,
+        "valores_nutricionales_100_g": {
+            "energia": "114kcal",
+            "grasas": "2,7g",
+            "hidratos": "20g",
+            "azucares": "15g",
+            "proteinas": "2,4g",
+            "sal": "0,15g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/301952",
+        "titulo": "Flan de café Dia Caprichoso pack 2 x 100 g",
+        "descripcion": "",
+        "categorias": [
+            "Natillas y flanes"
+        ],
+        "precio_total": 1.0,
+        "valores_nutricionales_100_g": {
+            "energia": "174kcal",
+            "grasas": "7,1g",
+            "hidratos": "23,5g",
+            "azucares": "20,7g",
+            "proteinas": "4,1g",
+            "sal": "0,2g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/85630",
+        "titulo": "Arroz con leche Dia Caprichoso pack 4 x 125 g",
+        "descripcion": "",
+        "categorias": [
+            "Natillas y flanes"
+        ],
+        "precio_total": 1.3,
+        "valores_nutricionales_100_g": {
+            "energia": "136kcal",
+            "grasas": "3,9g",
+            "hidratos": "22g",
+            "azucares": "14g",
+            "proteinas": "2,6g",
+            "sal": "0,11g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/3387",
+        "titulo": "Flan de huevo Dia Caprichoso pack 4 x 100 g",
+        "descripcion": "",
+        "categorias": [
+            "Natillas y flanes"
+        ],
+        "precio_total": 1.69,
+        "valores_nutricionales_100_g": {
+            "energia": "134kcal",
+            "grasas": "2g",
+            "hidratos": "21,5g",
+            "azucares": "20g",
+            "proteinas": "5,7g",
+            "sal": "0,18g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/yogures-y-postres/natillas-flan-y-arroz-con-leche/p/113550",
+        "titulo": "Natillas con galleta Dia Caprichoso pack 4 x 125 g",
+        "descripcion": "",
+        "categorias": [
+            "Natillas y flanes"
+        ],
+        "precio_total": 1.25,
+        "valores_nutricionales_100_g": {
+            "energia": "132kcal",
+            "grasas": "3,3g",
+            "hidratos": "23g",
+            "azucares": "18g",
+            "proteinas": "2,5g",
+            "sal": "0,17g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/congelados/pizzas-y-masas/p/81020",
+        "titulo": "Mini pizzas de jamón y queso Dia Al Punto 270 g",
+        "descripcion": "",
+        "categorias": [
+            "Pizzas y masas"
+        ],
+        "precio_total": 2.49,
+        "valores_nutricionales_100_g": {
+            "energia": "287kcal",
+            "grasas": "7,8g",
+            "hidratos": "27g",
+            "azucares": "2,8g",
+            "proteinas": "11g",
+            "sal": "1,4g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/congelados/pizzas-y-masas/p/16536",
+        "titulo": "Baguette de jamón y queso 2 unidades Dia Al Punto 250 g",
+        "descripcion": "",
+        "categorias": [
+            "Pizzas y masas"
+        ],
+        "precio_total": 1.89,
+        "valores_nutricionales_100_g": {
+            "energia": "217kcal",
+            "grasas": "6,2g",
+            "hidratos": "28g",
+            "azucares": "2,2g",
+            "proteinas": "11g",
+            "sal": "1,3g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/congelados/pizzas-y-masas/p/130615",
+        "titulo": "Pizza jamón y queso masa fina Dia Al Punto 350 g",
+        "descripcion": "",
+        "categorias": [
+            "Pizzas y masas"
+        ],
+        "precio_total": 2.49,
+        "valores_nutricionales_100_g": {
+            "energia": "205kcal",
+            "grasas": "6,8g",
+            "hidratos": "25,5g",
+            "azucares": "3,3g",
+            "proteinas": "9,5g",
+            "sal": "1,45g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/congelados/pizzas-y-masas/p/308609",
+        "titulo": "Pizza Stranger Things royale California 446 g",
+        "descripcion": "",
+        "categorias": [
+            "Pizzas y masas"
+        ],
+        "precio_total": 4.49,
+        "valores_nutricionales_100_g": {
+            "energia": "215kcal",
+            "grasas": "11g",
+            "hidratos": "14g",
+            "azucares": "0,1g",
+            "proteinas": "15g",
+            "sal": "1g",
+            "fibra": "3g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/congelados/pizzas-y-masas/p/250252",
+        "titulo": "Pizza barbacoa Dia Al Punto 350 g",
+        "descripcion": "",
+        "categorias": [
+            "Pizzas y masas"
+        ],
+        "precio_total": 2.49,
+        "valores_nutricionales_100_g": {
+            "energia": "231kcal",
+            "grasas": "8,3g",
+            "hidratos": "28g",
+            "azucares": "5,3g",
+            "proteinas": "9,9g",
+            "sal": "1,6g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/congelados/pizzas-y-masas/p/80000",
+        "titulo": "Pizza reina 2 unidades Dia Al Punto 700 g",
+        "descripcion": "",
+        "categorias": [
+            "Pizzas y masas"
+        ],
+        "precio_total": 3.39,
+        "valores_nutricionales_100_g": {
+            "energia": "205kcal",
+            "grasas": "6,8g",
+            "hidratos": "25g",
+            "azucares": "3,2g",
+            "proteinas": "9,6g",
+            "sal": "1,4g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/congelados/pizzas-y-masas/p/266016",
+        "titulo": "Pizza crispy bacon Dia Al Punto 450 g",
+        "descripcion": "",
+        "categorias": [
+            "Pizzas y masas"
+        ],
+        "precio_total": 3.99,
+        "valores_nutricionales_100_g": {
+            "energia": "242kcal",
+            "grasas": "9,6g",
+            "hidratos": "26g",
+            "azucares": "4,7g",
+            "proteinas": "12g",
+            "sal": "1,5g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/congelados/pizzas-y-masas/p/53870",
+        "titulo": "Pizza cuatro quesos Dia Al Punto 400 g",
+        "descripcion": "",
+        "categorias": [
+            "Pizzas y masas"
+        ],
+        "precio_total": 2.49,
+        "valores_nutricionales_100_g": {
+            "energia": "254kcal",
+            "grasas": "10,7g",
+            "hidratos": "27g",
+            "azucares": "2,7g",
+            "proteinas": "11,5g",
+            "sal": "1,3g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/congelados/pizzas-y-masas/p/54213",
+        "titulo": "Pizza bacon y atún Dia Al Punto 400 g",
+        "descripcion": "",
+        "categorias": [
+            "Pizzas y masas"
+        ],
+        "precio_total": 2.49,
+        "valores_nutricionales_100_g": {
+            "energia": "234kcal",
+            "grasas": "8,9g",
+            "hidratos": "27g",
+            "azucares": "3,1g",
+            "proteinas": "10g",
+            "sal": "1,4g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/congelados/pizzas-y-masas/p/203958",
+        "titulo": "Bases de pizza 3 unidades Dia Al Punto 420 g",
+        "descripcion": "",
+        "categorias": [
+            "Pizzas y masas"
+        ],
+        "precio_total": 1.79,
+        "valores_nutricionales_100_g": {
+            "energia": "286kcal",
+            "grasas": "4,9g",
+            "hidratos": "52g",
+            "azucares": "1,5g",
+            "proteinas": "7,5g",
+            "sal": "1g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/azucar-y-edulcorantes/p/265466",
+        "titulo": "Azúcar moreno en sobres Dia caja 300 g",
+        "descripcion": "",
+        "categorias": [
+            "Azucar y edulcorantes"
+        ],
+        "precio_total": 1.39,
+        "valores_nutricionales_100_g": {
+            "energia": "402kcal",
+            "grasas": "0g",
+            "hidratos": "100g",
+            "azucares": "100g",
+            "proteinas": "0,5g",
+            "sal": "0,01g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/azucar-y-edulcorantes/p/304818",
+        "titulo": "Azúcar moreno de caña integral Dia bolsa 1 Kg",
+        "descripcion": "",
+        "categorias": [
+            "Azucar y edulcorantes"
+        ],
+        "precio_total": 1.89,
+        "valores_nutricionales_100_g": {
+            "energia": "402kcal",
+            "grasas": "0g",
+            "hidratos": "100g",
+            "azucares": "100g",
+            "proteinas": "0,5g",
+            "sal": "0,01g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/azucar-y-edulcorantes/p/256649",
+        "titulo": "Panela azúcar moreno de caña integral Azucarera bolsa 500 g",
+        "descripcion": "",
+        "categorias": [
+            "Azucar y edulcorantes"
+        ],
+        "precio_total": 2.09,
+        "valores_nutricionales_100_g": {
+            "energia": "376kcal",
+            "grasas": "0g",
+            "hidratos": "94g",
+            "azucares": "94g",
+            "proteinas": "0g",
+            "sal": "0g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/azucar-y-edulcorantes/p/178",
+        "titulo": "Azúcar blanco Azucarera paquete 1 Kg",
+        "descripcion": "",
+        "categorias": [
+            "Azucar y edulcorantes"
+        ],
+        "precio_total": 1.07,
+        "valores_nutricionales_100_g": {
+            "energia": "400kcal",
+            "grasas": "0g",
+            "hidratos": "100g",
+            "azucares": "100g",
+            "proteinas": "0g",
+            "sal": "0g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/azucar-y-edulcorantes/p/265464",
+        "titulo": "Azúcar blanco en sobres Dia caja 300 g",
+        "descripcion": "",
+        "categorias": [
+            "Azucar y edulcorantes"
+        ],
+        "precio_total": 1.25,
+        "valores_nutricionales_100_g": {
+            "energia": "400kcal",
+            "grasas": "0g",
+            "hidratos": "100g",
+            "azucares": "100g",
+            "proteinas": "0g",
+            "sal": "0g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/azucar-y-edulcorantes/p/42570",
+        "titulo": "Azúcar moreno de caña integral Azucarera brik 800 g",
+        "descripcion": "",
+        "categorias": [
+            "Azucar y edulcorantes"
+        ],
+        "precio_total": 1.89,
+        "valores_nutricionales_100_g": {
+            "energia": "380kcal",
+            "grasas": "0g",
+            "hidratos": "95g",
+            "azucares": "95g",
+            "proteinas": "0g",
+            "sal": "0g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/miel/p/133109",
+        "titulo": "Miel de flores antigoteo Mielove de Dia frasco 500 g",
+        "descripcion": "",
+        "categorias": [
+            "Miel"
+        ],
+        "precio_total": 3.19,
+        "valores_nutricionales_100_g": {
+            "energia": "330kcal",
+            "grasas": "0g",
+            "hidratos": "82,5g",
+            "azucares": "76,2g",
+            "proteinas": "0,2g",
+            "sal": "0,04g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/miel/p/222953",
+        "titulo": "Miel de romero Mielove de Dia frasco 350 g",
+        "descripcion": "",
+        "categorias": [
+            "Miel"
+        ],
+        "precio_total": 3.99,
+        "valores_nutricionales_100_g": {
+            "energia": "335kcal",
+            "grasas": "0g",
+            "hidratos": "83g",
+            "azucares": "77g",
+            "proteinas": "0g",
+            "sal": "0g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/miel/p/17255",
+        "titulo": "Miel de flores antigoteo Granja san fancisco bote 350 g",
+        "descripcion": "",
+        "categorias": [
+            "Miel"
+        ],
+        "precio_total": 5.5,
+        "valores_nutricionales_100_g": {
+            "energia": "320kcal",
+            "grasas": "0,2g",
+            "hidratos": "79g",
+            "azucares": "79g",
+            "proteinas": "0,3g",
+            "sal": "0,03g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/miel/p/297",
+        "titulo": "Miel de flores Mielove de Dia frasco 1 Kg",
+        "descripcion": "",
+        "categorias": [
+            "Miel"
+        ],
+        "precio_total": 4.89,
+        "valores_nutricionales_100_g": {
+            "energia": "330kcal",
+            "grasas": "0g",
+            "hidratos": "82,5g",
+            "azucares": "76,2g",
+            "proteinas": "0,2g",
+            "sal": "0,04g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/miel/p/274320",
+        "titulo": "Sirope de caña antigoteo Ramiflor frasco 500 g",
+        "descripcion": "",
+        "categorias": [
+            "Miel"
+        ],
+        "precio_total": 3.5,
+        "valores_nutricionales_100_g": {
+            "energia": "327kcal",
+            "grasas": "0g",
+            "hidratos": "81,1g",
+            "azucares": "78,9g",
+            "proteinas": "0,6g",
+            "sal": "0g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/miel/p/302704",
+        "titulo": "Miel de montaña Mielove de Dia frasco 500 g",
+        "descripcion": "",
+        "categorias": [
+            "Miel"
+        ],
+        "precio_total": 4.99,
+        "valores_nutricionales_100_g": {
+            "energia": "331kcal",
+            "grasas": "0g",
+            "hidratos": "83g",
+            "azucares": "76g",
+            "proteinas": "0g",
+            "sal": "0g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/miel/p/222956",
+        "titulo": "Miel de eucalipto Mielove de Dia frasco 350 g",
+        "descripcion": "",
+        "categorias": [
+            "Miel"
+        ],
+        "precio_total": 3.19,
+        "valores_nutricionales_100_g": {
+            "energia": "335kcal",
+            "grasas": "0g",
+            "hidratos": "83g",
+            "azucares": "77g",
+            "proteinas": "0g",
+            "sal": "0g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/miel/p/222955",
+        "titulo": "Miel de azahar Mielove de Dia frasco 350 g",
+        "descripcion": "",
+        "categorias": [
+            "Miel"
+        ],
+        "precio_total": 3.19,
+        "valores_nutricionales_100_g": {
+            "energia": "335kcal",
+            "grasas": "0g",
+            "hidratos": "83g",
+            "azucares": "77g",
+            "proteinas": "0g",
+            "sal": "0g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/preparados-para-postres/p/106037",
+        "titulo": "Preparado para crepes Delimagic de Dia frasco 200 g",
+        "descripcion": "",
+        "categorias": [
+            "Preparados postres"
+        ],
+        "precio_total": 1.99,
+        "valores_nutricionales_100_g": {
+            "energia": "357kcal",
+            "grasas": "2g",
+            "hidratos": "74,1g",
+            "azucares": "11,1g",
+            "proteinas": "9,4g",
+            "sal": "1,31g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/preparados-para-postres/p/161789",
+        "titulo": "Sirope de fresa Delimagic de Dia botella 295 g",
+        "descripcion": "",
+        "categorias": [
+            "Preparados postres"
+        ],
+        "precio_total": 1.79,
+        "valores_nutricionales_100_g": {
+            "energia": "301kcal",
+            "grasas": "0g",
+            "hidratos": "75g",
+            "azucares": "57g",
+            "proteinas": "0g",
+            "sal": "0,01g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/preparados-para-postres/p/21651",
+        "titulo": "Caramelo líquido Delimagic de Dia botella 400 g",
+        "descripcion": "",
+        "categorias": [
+            "Preparados postres"
+        ],
+        "precio_total": 2.29,
+        "valores_nutricionales_100_g": {
+            "energia": "311kcal",
+            "grasas": "0g",
+            "hidratos": "78g",
+            "azucares": "42g",
+            "proteinas": "0g",
+            "sal": "0,03g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/preparados-para-postres/p/161790",
+        "titulo": "Sirope de chocolate Delimagic de Dia botella 295 g",
+        "descripcion": "",
+        "categorias": [
+            "Preparados postres"
+        ],
+        "precio_total": 1.79,
+        "valores_nutricionales_100_g": {
+            "energia": "320kcal",
+            "grasas": "0,9g",
+            "hidratos": "75g",
+            "azucares": "55g",
+            "proteinas": "1,7g",
+            "sal": "0,01g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/preparados-para-postres/p/26640",
+        "titulo": "Preparado para flanes y natillas Flanin caja 192 g",
+        "descripcion": "",
+        "categorias": [
+            "Preparados postres"
+        ],
+        "precio_total": 1.75,
+        "valores_nutricionales_100_g": {
+            "energia": "112kcal",
+            "grasas": "1,3g",
+            "hidratos": "22g",
+            "azucares": "20g",
+            "proteinas": "2,8g",
+            "sal": "0,1g",
+            "fibra": "0,5g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/preparados-para-postres/p/89785",
+        "titulo": "Preparado para tarta de oreo Royal caja 215 g",
+        "descripcion": "",
+        "categorias": [
+            "Preparados postres"
+        ],
+        "precio_total": 3.99,
+        "valores_nutricionales_100_g": {
+            "energia": "262kcal",
+            "grasas": "12g",
+            "hidratos": "32g",
+            "azucares": "18g",
+            "proteinas": "5,5g",
+            "sal": "0,42g",
+            "fibra": "1,2g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/preparados-para-postres/p/140701",
+        "titulo": "Preparado de tortitas americanas Mary Lee bolsa 156 g",
+        "descripcion": "",
+        "categorias": [
+            "Preparados postres"
+        ],
+        "precio_total": 1.75,
+        "valores_nutricionales_100_g": {
+            "energia": "350kcal",
+            "grasas": "2,5g",
+            "hidratos": "73,3g",
+            "azucares": "11,7g",
+            "proteinas": "8,3g",
+            "sal": "2,6g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/preparados-para-postres/p/243992",
+        "titulo": "Perlitas de chocolate Dr. Oetker bolsa 100 g",
+        "descripcion": "",
+        "categorias": [
+            "Preparados postres"
+        ],
+        "precio_total": 3.79,
+        "valores_nutricionales_100_g": {
+            "energia": "504kcal",
+            "grasas": "26g",
+            "hidratos": "60g",
+            "azucares": "57g",
+            "proteinas": "4,2g",
+            "sal": "0,01g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/preparados-para-postres/p/262260",
+        "titulo": "Gelatina sabor fresa Royal caja 114 g",
+        "descripcion": "",
+        "categorias": [
+            "Preparados postres"
+        ],
+        "precio_total": 2.79,
+        "valores_nutricionales_100_g": {
+            "proteinas": "1,3g",
+            "energia": "39kcal",
+            "grasas": "0g",
+            "hidratos": "8,3g",
+            "azucares": "8,1g",
+            "sal": "0,1g",
+            "fibra": "0g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/preparados-para-postres/p/262263",
+        "titulo": "Gelatina sabor limón Royal caja 114 g",
+        "descripcion": "",
+        "categorias": [
+            "Preparados postres"
+        ],
+        "precio_total": 2.85,
+        "valores_nutricionales_100_g": {
+            "proteinas": "1,3g",
+            "energia": "39kcal",
+            "grasas": "0g",
+            "hidratos": "8,3g",
+            "azucares": "8,2g",
+            "sal": "0,11g",
+            "fibra": "0g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/chocolates-y-bombones/p/306068",
+        "titulo": "Mini barritas de chocolate con leche Dia Temptation caja 50 g",
+        "descripcion": "",
+        "categorias": [
+            "Chocolates"
+        ],
+        "precio_total": 0.85,
+        "valores_nutricionales_100_g": {
+            "energia": "555kcal",
+            "grasas": "34,9g",
+            "hidratos": "50,6g",
+            "azucares": "50,2g",
+            "proteinas": "9,1g",
+            "sal": "0,31g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/chocolates-y-bombones/p/291612",
+        "titulo": "Mini huevos de chocolate rellenos Dia Temptation bolsa 150 g",
+        "descripcion": "",
+        "categorias": [
+            "Chocolates"
+        ],
+        "precio_total": 1.99,
+        "valores_nutricionales_100_g": {
+            "energia": "593kcal",
+            "grasas": "40g",
+            "hidratos": "50g",
+            "azucares": "50g",
+            "proteinas": "6,9g",
+            "sal": "0,15g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/chocolates-y-bombones/p/235055",
+        "titulo": "Chocolate negro 85% cacao Dia Temptation 100 g",
+        "descripcion": "",
+        "categorias": [
+            "Chocolates"
+        ],
+        "precio_total": 1.95,
+        "valores_nutricionales_100_g": {
+            "energia": "542kcal",
+            "grasas": "43g",
+            "hidratos": "22g",
+            "azucares": "16g",
+            "proteinas": "11g",
+            "sal": "0,06g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/chocolates-y-bombones/p/300067",
+        "titulo": "Chocolate con leche Dia Temptation 100 g",
+        "descripcion": "",
+        "categorias": [
+            "Chocolates"
+        ],
+        "precio_total": 1.0,
+        "valores_nutricionales_100_g": {
+            "energia": "546kcal",
+            "grasas": "32g",
+            "hidratos": "58g",
+            "azucares": "57g",
+            "proteinas": "5,6g",
+            "sal": "0,19g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/chocolates-y-bombones/p/300065",
+        "titulo": "Chocolate negro 85% cacao en porciones Dia Temptation bolsa 176 g",
+        "descripcion": "",
+        "categorias": [
+            "Chocolates"
+        ],
+        "precio_total": 3.34,
+        "valores_nutricionales_100_g": {
+            "energia": "550kcal",
+            "grasas": "42g",
+            "hidratos": "21g",
+            "azucares": "16g",
+            "proteinas": "13g",
+            "sal": "0,03g",
+            "fibra": "15g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/chocolates-y-bombones/p/300066",
+        "titulo": "Chocolate blanco Dia Temptation 100 g",
+        "descripcion": "",
+        "categorias": [
+            "Chocolates"
+        ],
+        "precio_total": 1.15,
+        "valores_nutricionales_100_g": {
+            "energia": "539kcal",
+            "grasas": "31g",
+            "hidratos": "59g",
+            "azucares": "59g",
+            "proteinas": "6g",
+            "sal": "0,3g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/chocolates-y-bombones/p/205200",
+        "titulo": "Barritas de chocolate con leche y avellanas Dia Temptation bolsa 115 g",
+        "descripcion": "",
+        "categorias": [
+            "Chocolates"
+        ],
+        "precio_total": 1.65,
+        "valores_nutricionales_100_g": {
+            "energia": "530kcal",
+            "grasas": "27,7g",
+            "hidratos": "65,3g",
+            "azucares": "52,7g",
+            "proteinas": "4,2g",
+            "sal": "0,17g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/chocolates-y-bombones/p/300057",
+        "titulo": "Chocolate con leche crujiente Dia Temptation 75 g",
+        "descripcion": "",
+        "categorias": [
+            "Chocolates"
+        ],
+        "precio_total": 0.95,
+        "valores_nutricionales_100_g": {
+            "energia": "516kcal",
+            "grasas": "27g",
+            "hidratos": "62g",
+            "azucares": "54g",
+            "proteinas": "5,9g",
+            "sal": "0,24g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/chocolates-y-bombones/p/11185",
+        "titulo": "Chocolate negro sin azúcares añadidos Dia Temptation 100 g",
+        "descripcion": "",
+        "categorias": [
+            "Chocolates"
+        ],
+        "precio_total": 1.45,
+        "valores_nutricionales_100_g": {
+            "azucares": "0,6g",
+            "energia": "462kcal",
+            "grasas": "35g",
+            "hidratos": "47g",
+            "proteinas": "5,5g",
+            "sal": "0,05g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/caramelos-chicles-y-golosinas/p/306383",
+        "titulo": "Golosinas sandías Dia Marcelo Caramelo bolsa 100 g",
+        "descripcion": "",
+        "categorias": [
+            "Caramelos"
+        ],
+        "precio_total": 0.85,
+        "valores_nutricionales_100_g": {
+            "energia": "332kcal",
+            "grasas": "0g",
+            "hidratos": "79g",
+            "azucares": "66g",
+            "proteinas": "3,6g",
+            "sal": "0,2g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/caramelos-chicles-y-golosinas/p/306392",
+        "titulo": "Golosinas fruta tropical con 8% zumo Dia Marcelo Caramelo bolsa 100 g",
+        "descripcion": "",
+        "categorias": [
+            "Caramelos"
+        ],
+        "precio_total": 0.95,
+        "valores_nutricionales_100_g": {
+            "energia": "336kcal",
+            "grasas": "0,2g",
+            "hidratos": "78g",
+            "azucares": "69g",
+            "proteinas": "4,3g",
+            "sal": "0,2g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/caramelos-chicles-y-golosinas/p/306387",
+        "titulo": "Golosinas gusanos pica Dia Marcelo Caramelo bolsa 100 g",
+        "descripcion": "",
+        "categorias": [
+            "Caramelos"
+        ],
+        "precio_total": 0.85,
+        "valores_nutricionales_100_g": {
+            "energia": "334kcal",
+            "grasas": "0g",
+            "hidratos": "78g",
+            "azucares": "62g",
+            "proteinas": "5,5g",
+            "sal": "0,1g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/caramelos-chicles-y-golosinas/p/306397",
+        "titulo": "Regaliz rueda rojo Dia Marcelo Caramelo bolsa 225 g",
+        "descripcion": "",
+        "categorias": [
+            "Caramelos"
+        ],
+        "precio_total": 1.15,
+        "valores_nutricionales_100_g": {
+            "energia": "346kcal",
+            "grasas": "3,5g",
+            "hidratos": "75g",
+            "azucares": "45g",
+            "proteinas": "3,5g",
+            "sal": "0,13g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/caramelos-chicles-y-golosinas/p/306400",
+        "titulo": "Golosinas surtidas mix brillo Dia Marcelo Caramelo bolsa 200 g",
+        "descripcion": "",
+        "categorias": [
+            "Caramelos"
+        ],
+        "precio_total": 1.15,
+        "valores_nutricionales_100_g": {
+            "energia": "322kcal",
+            "grasas": "0g",
+            "hidratos": "75g",
+            "azucares": "51g",
+            "proteinas": "6g",
+            "sal": "0,1g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/caramelos-chicles-y-golosinas/p/306396",
+        "titulo": "Golosinas moras Dia Marcelo Caramelo bolsa 200 g",
+        "descripcion": "",
+        "categorias": [
+            "Caramelos"
+        ],
+        "precio_total": 1.09,
+        "valores_nutricionales_100_g": {
+            "energia": "352kcal",
+            "grasas": "0g",
+            "hidratos": "84g",
+            "azucares": "76g",
+            "proteinas": "4g",
+            "sal": "0,13g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/caramelos-chicles-y-golosinas/p/306382",
+        "titulo": "Golosinas besitos de fresa Dia Marcelo Caramelo bolsa 100 g",
+        "descripcion": "",
+        "categorias": [
+            "Caramelos"
+        ],
+        "precio_total": 0.85,
+        "valores_nutricionales_100_g": {
+            "energia": "326kcal",
+            "grasas": "0g",
+            "hidratos": "79g",
+            "azucares": "58g",
+            "proteinas": "4g",
+            "sal": "0,1g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/caramelos-chicles-y-golosinas/p/306401",
+        "titulo": "Golosinas surtidas mix pica Dia Marcelo Caramelo bolsa 200 g",
+        "descripcion": "",
+        "categorias": [
+            "Caramelos"
+        ],
+        "precio_total": 1.15,
+        "valores_nutricionales_100_g": {
+            "energia": "315kcal",
+            "grasas": "0g",
+            "hidratos": "76g",
+            "azucares": "52g",
+            "proteinas": "4,6g",
+            "sal": "0,1g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/caramelos-chicles-y-golosinas/p/161786",
+        "titulo": "Caramelos de eucalipto y menta Iceberg de Dia bolsa 300 g",
+        "descripcion": "",
+        "categorias": [
+            "Caramelos"
+        ],
+        "precio_total": 2.19,
+        "valores_nutricionales_100_g": {
+            "energia": "388kcal",
+            "grasas": "0g",
+            "hidratos": "97g",
+            "azucares": "77g",
+            "proteinas": "0g",
+            "sal": "0g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/azucar-chocolates-y-caramelos/caramelos-chicles-y-golosinas/p/161768",
+        "titulo": "Regaliz rojo torcidas Dia Marcelo Caramelo bolsa 225 g",
+        "descripcion": "",
+        "categorias": [
+            "Caramelos"
+        ],
+        "precio_total": 1.15,
+        "valores_nutricionales_100_g": {
+            "energia": "346kcal",
+            "grasas": "3,5g",
+            "hidratos": "75g",
+            "azucares": "45g",
+            "proteinas": "3,5g",
+            "sal": "0,13g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/galletas/p/10410",
+        "titulo": "Galletas digestive con chocolate Galleteca de Dia paquete 300 g",
+        "descripcion": "",
+        "categorias": [
+            "Galletas"
+        ],
+        "precio_total": 1.4,
+        "valores_nutricionales_100_g": {
+            "energia": "463kcal",
+            "grasas": "20g",
+            "hidratos": "63g",
+            "azucares": "26g",
+            "proteinas": "6g",
+            "sal": "1,4g",
+            "fibra": "3,6g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/galletas/p/149293",
+        "titulo": "Galletas dorada maría Galleteca de Dia paquete 800 g",
+        "descripcion": "",
+        "categorias": [
+            "Galletas"
+        ],
+        "precio_total": 1.39,
+        "valores_nutricionales_100_g": {
+            "energia": "458kcal",
+            "grasas": "15g",
+            "hidratos": "74g",
+            "azucares": "20g",
+            "proteinas": "5,7g",
+            "sal": "0,73g",
+            "fibra": "2g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/galletas/p/309213",
+        "titulo": "Galletas pretzel rosa Galleteca de Dia 100 g",
+        "descripcion": "",
+        "categorias": [
+            "Galletas"
+        ],
+        "precio_total": 1.59,
+        "valores_nutricionales_100_g": {
+            "energia": "484kcal",
+            "grasas": "20,6g",
+            "hidratos": "65,4g",
+            "azucares": "31,3g",
+            "proteinas": "8,2g",
+            "sal": "2,7g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/galletas/p/32812",
+        "titulo": "Galletas rellenas de crema de chocolate Galleteca de Dia paquete 500 g",
+        "descripcion": "",
+        "categorias": [
+            "Galletas"
+        ],
+        "precio_total": 1.3,
+        "valores_nutricionales_100_g": {
+            "energia": "480kcal",
+            "grasas": "20g",
+            "hidratos": "67g",
+            "azucares": "32g",
+            "proteinas": "5,9g",
+            "sal": "0,45g",
+            "fibra": "4g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/galletas/p/220172",
+        "titulo": "Barquillos rellenos de cacao Galleteca de Dia bolsa 210 g",
+        "descripcion": "",
+        "categorias": [
+            "Galletas"
+        ],
+        "precio_total": 1.15,
+        "valores_nutricionales_100_g": {
+            "energia": "521kcal",
+            "grasas": "28g",
+            "hidratos": "60g",
+            "azucares": "27g",
+            "proteinas": "5,9g",
+            "sal": "0,18g",
+            "fibra": "5,9g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/galletas/p/169611",
+        "titulo": "Galletas hookies tuestis Gullón caja 400 + 200 g gratis",
+        "descripcion": "",
+        "categorias": [
+            "Galletas"
+        ],
+        "precio_total": 1.25,
+        "valores_nutricionales_100_g": {
+            "energia": "458kcal",
+            "grasas": "15g",
+            "hidratos": "71g",
+            "azucares": "21g",
+            "proteinas": "7,5g",
+            "sal": "0,68g",
+            "fibra": "4,5g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/galletas/p/220174",
+        "titulo": "Galletas de cacao rellenas de crema Galleteca de Dia caja 220 g",
+        "descripcion": "",
+        "categorias": [
+            "Galletas"
+        ],
+        "precio_total": 0.83,
+        "valores_nutricionales_100_g": {
+            "energia": "461kcal",
+            "grasas": "20,1g",
+            "hidratos": "64,2g",
+            "azucares": "32g",
+            "proteinas": "4,4g",
+            "sal": "0,95g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/galletas/p/220178",
+        "titulo": "Mini galletas con pepitas de chocolate Galleteca de Dia caja 160 g",
+        "descripcion": "",
+        "categorias": [
+            "Galletas"
+        ],
+        "precio_total": 1.4,
+        "valores_nutricionales_100_g": {
+            "energia": "492kcal",
+            "grasas": "23,7g",
+            "hidratos": "62g",
+            "azucares": "29,2g",
+            "proteinas": "5,9g",
+            "sal": "0,84g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/galletas/p/220175",
+        "titulo": "Galletas cubiertas de chocolate con leche Galleteca de Dia caja 150 g",
+        "descripcion": "",
+        "categorias": [
+            "Galletas"
+        ],
+        "precio_total": 1.4,
+        "valores_nutricionales_100_g": {
+            "energia": "491kcal",
+            "grasas": "22g",
+            "hidratos": "66g",
+            "azucares": "38g",
+            "proteinas": "5,8g",
+            "sal": "0,48g",
+            "fibra": "2,8g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/galletas/p/303710",
+        "titulo": "Galletas rellenas de caramelo salado Galleteca de Dia bolsa 120 g",
+        "descripcion": "",
+        "categorias": [
+            "Galletas"
+        ],
+        "precio_total": 120.0,
+        "valores_nutricionales_100_g": {
+            "sal": "0,48g",
+            "energia": "493kcal",
+            "grasas": "22,9g",
+            "hidratos": "65,8g",
+            "azucares": "52,6g",
+            "proteinas": "5g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/galletas-saladas/p/303657",
+        "titulo": "Mix de galletas saladas Dia Snack Maniac bote 350 g",
+        "descripcion": "",
+        "categorias": [
+            "Galletas saladas"
+        ],
+        "precio_total": 1.29,
+        "valores_nutricionales_100_g": {
+            "sal": "2g",
+            "energia": "462kcal",
+            "grasas": "19g",
+            "hidratos": "63g",
+            "azucares": "10g",
+            "proteinas": "7,6g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/galletas-saladas/p/307600",
+        "titulo": "Galletas saladas tomate y hierbas Elephant bolsa 70 g",
+        "descripcion": "",
+        "categorias": [
+            "Galletas saladas"
+        ],
+        "precio_total": 1.29,
+        "valores_nutricionales_100_g": {
+            "sal": "2g",
+            "energia": "430kcal",
+            "grasas": "12g",
+            "hidratos": "70g",
+            "azucares": "8,1g",
+            "proteinas": "9,9g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/galletas-saladas/p/308839",
+        "titulo": "Salmas clásicas Zenissimo caja 144 g",
+        "descripcion": "",
+        "categorias": [
+            "Galletas saladas"
+        ],
+        "precio_total": 2.59,
+        "valores_nutricionales_100_g": {
+            "sal": "1,3g",
+            "energia": "393kcal",
+            "grasas": "4,1g",
+            "hidratos": "78g",
+            "azucares": "1,5g",
+            "proteinas": "7,3g",
+            "fibra": "8g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/galletas-saladas/p/309484",
+        "titulo": "Crackers Dia Snack Maniac 200 g",
+        "descripcion": "",
+        "categorias": [
+            "Galletas saladas"
+        ],
+        "precio_total": 0.99,
+        "valores_nutricionales_100_g": {
+            "energia": "482kcal",
+            "grasas": "20g",
+            "hidratos": "67g",
+            "azucares": "5,2g",
+            "proteinas": "7,3g",
+            "sal": "1,4g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/galletas-saladas/p/310703",
+        "titulo": "Tostas de pan mariñeiras con aceite de oliva Daveiga 200 g",
+        "descripcion": "",
+        "categorias": [
+            "Galletas saladas"
+        ],
+        "precio_total": 2.25,
+        "valores_nutricionales_100_g": {
+            "energia": "421kcal",
+            "grasas": "11g",
+            "hidratos": "67g",
+            "azucares": "2,8g",
+            "proteinas": "11g",
+            "sal": "1,3g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/galletas-saladas/p/64411",
+        "titulo": "Crackers Tuc bolsa 100 g",
+        "descripcion": "",
+        "categorias": [
+            "Galletas saladas"
+        ],
+        "precio_total": 1.35,
+        "valores_nutricionales_100_g": {
+            "sal": "1,7g",
+            "energia": "482kcal",
+            "grasas": "19g",
+            "hidratos": "67g",
+            "azucares": "7,1g",
+            "proteinas": "8,3g",
+            "fibra": "2,4g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/galletas-saladas/p/310702",
+        "titulo": "Palitos pretzel con sal Xox 250 g",
+        "descripcion": "",
+        "categorias": [
+            "Galletas saladas"
+        ],
+        "precio_total": 1.69,
+        "valores_nutricionales_100_g": {
+            "sal": "5g",
+            "energia": "384kcal",
+            "grasas": "3,6g",
+            "hidratos": "75g",
+            "azucares": "1,8g",
+            "proteinas": "12g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/galletas-saladas/p/301995",
+        "titulo": "Galletas saladas Dia Snack Maniac bolsa 200 g",
+        "descripcion": "",
+        "categorias": [
+            "Galletas saladas"
+        ],
+        "precio_total": 0.95,
+        "valores_nutricionales_100_g": {
+            "sal": "2g",
+            "energia": "505kcal",
+            "grasas": "26g",
+            "hidratos": "60g",
+            "azucares": "8,7g",
+            "proteinas": "6,5g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/galletas-saladas/p/310375",
+        "titulo": "Galletas saladas con quinoa y chía Gullón bote 250 g",
+        "descripcion": "",
+        "categorias": [
+            "Galletas saladas"
+        ],
+        "precio_total": 1.99,
+        "valores_nutricionales_100_g": {
+            "sal": "2,8g",
+            "energia": "479kcal",
+            "grasas": "22g",
+            "hidratos": "58g",
+            "azucares": "6,2g",
+            "proteinas": "8,2g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/galletas-saladas/p/310220",
+        "titulo": "Galletas crackers saladas Ritz caja 200 g",
+        "descripcion": "",
+        "categorias": [
+            "Galletas saladas"
+        ],
+        "precio_total": 2.89,
+        "valores_nutricionales_100_g": {
+            "sal": "1,45g",
+            "energia": "490kcal",
+            "grasas": "23g",
+            "hidratos": "61g",
+            "azucares": "8,4g",
+            "proteinas": "7,8g",
+            "fibra": "3,3g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/bolleria/p/288020",
+        "titulo": "Magdalenas clásicas El molino de Dia bolsa 515 g",
+        "descripcion": "",
+        "categorias": [
+            "Bollería"
+        ],
+        "precio_total": 1.99,
+        "valores_nutricionales_100_g": {
+            "energia": "462kcal",
+            "grasas": "27g",
+            "hidratos": "49g",
+            "azucares": "25g",
+            "proteinas": "5,2g",
+            "sal": "0,98g",
+            "fibra": "5,2g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/bolleria/p/16103",
+        "titulo": "Rosquillas glaseadas El molino de Dia caja 208 g",
+        "descripcion": "",
+        "categorias": [
+            "Bollería"
+        ],
+        "precio_total": 1.4,
+        "valores_nutricionales_100_g": {
+            "energia": "410kcal",
+            "grasas": "24g",
+            "hidratos": "42g",
+            "azucares": "16g",
+            "proteinas": "5,4g",
+            "sal": "0,94g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/bolleria/p/82569",
+        "titulo": "Palmeritas El molino de Dia bandeja 245 g",
+        "descripcion": "",
+        "categorias": [
+            "Bollería"
+        ],
+        "precio_total": 245.0,
+        "valores_nutricionales_100_g": {
+            "energia": "541kcal",
+            "grasas": "32g",
+            "hidratos": "57,8g",
+            "azucares": "25,8g",
+            "proteinas": "4,6g",
+            "sal": "0,78g",
+            "fibra": "4,6g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/bolleria/p/288022",
+        "titulo": "Croissants rellenos de cacao y avellanas El molino de Dia bolsa 315 g",
+        "descripcion": "",
+        "categorias": [
+            "Bollería"
+        ],
+        "precio_total": 1.64,
+        "valores_nutricionales_100_g": {
+            "energia": "505kcal",
+            "grasas": "31g",
+            "hidratos": "50g",
+            "azucares": "26g",
+            "proteinas": "5,5g",
+            "sal": "0,63g",
+            "fibra": "5,5g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/bolleria/p/288021",
+        "titulo": "Croissants El molino de Dia bolsa 390 g",
+        "descripcion": "",
+        "categorias": [
+            "Bollería"
+        ],
+        "precio_total": 1.68,
+        "valores_nutricionales_100_g": {
+            "energia": "458kcal",
+            "grasas": "27g",
+            "hidratos": "46g",
+            "azucares": "11,8g",
+            "proteinas": "6,6g",
+            "sal": "0,75g",
+            "fibra": "6,6g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/bolleria/p/127308",
+        "titulo": "Napolitanas rellenas de crema de cacao El molino de Dia bolsa 270 g",
+        "descripcion": "",
+        "categorias": [
+            "Bollería"
+        ],
+        "precio_total": 1.31,
+        "valores_nutricionales_100_g": {
+            "energia": "397kcal",
+            "grasas": "18,5g",
+            "hidratos": "50,8g",
+            "azucares": "19,8g",
+            "proteinas": "5,2g",
+            "sal": "0,7g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/bolleria/p/88697",
+        "titulo": "Rosquillas de chocolate El molino de Dia bandeja 240 g",
+        "descripcion": "",
+        "categorias": [
+            "Bollería"
+        ],
+        "precio_total": 1.69,
+        "valores_nutricionales_100_g": {
+            "energia": "459kcal",
+            "grasas": "29g",
+            "hidratos": "42g",
+            "azucares": "12g",
+            "proteinas": "6,7g",
+            "sal": "0,44g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/bolleria/p/306402",
+        "titulo": "Bocaditos El molino de Dia bolsa 195 g",
+        "descripcion": "",
+        "categorias": [
+            "Bollería"
+        ],
+        "precio_total": 1.25,
+        "valores_nutricionales_100_g": {
+            "energia": "432kcal",
+            "grasas": "21,6g",
+            "hidratos": "52,6g",
+            "azucares": "24g",
+            "proteinas": "6,3g",
+            "sal": "0,87g",
+            "fibra": "1,1g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/bolleria/p/303498",
+        "titulo": "Magdalenas sin gluten El molino de Dia bolsa 160 g",
+        "descripcion": "",
+        "categorias": [
+            "Bollería"
+        ],
+        "precio_total": 1.79,
+        "valores_nutricionales_100_g": {
+            "energia": "448kcal",
+            "grasas": "24g",
+            "hidratos": "56g",
+            "azucares": "26g",
+            "proteinas": "2,9g",
+            "sal": "0,91g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/cereales/p/74306",
+        "titulo": "Cereales de pétalos de trigo y chocolate Gran Dia caja 500 g",
+        "descripcion": "",
+        "categorias": [
+            "Cereales"
+        ],
+        "precio_total": 2.0,
+        "valores_nutricionales_100_g": {
+            "energia": "388kcal",
+            "grasas": "4,4g",
+            "hidratos": "75g",
+            "azucares": "24g",
+            "proteinas": "9,1g",
+            "sal": "0,34g",
+            "fibra": "6,4g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/cereales/p/37253",
+        "titulo": "Cereales de copos de maíz con azúcar Gran Dia caja 500 g",
+        "descripcion": "",
+        "categorias": [
+            "Cereales"
+        ],
+        "precio_total": 1.99,
+        "valores_nutricionales_100_g": {
+            "energia": "380kcal",
+            "grasas": "0,9g",
+            "hidratos": "85,1g",
+            "azucares": "24,4g",
+            "proteinas": "6,5g",
+            "sal": "1,5g",
+            "fibra": "6g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/cereales/p/111278",
+        "titulo": "Cereales rellenos de leche Gran Dia caja 500 g",
+        "descripcion": "",
+        "categorias": [
+            "Cereales"
+        ],
+        "precio_total": 2.39,
+        "valores_nutricionales_100_g": {
+            "energia": "447kcal",
+            "grasas": "16g",
+            "hidratos": "64g",
+            "azucares": "26g",
+            "proteinas": "9,5g",
+            "sal": "0,42g",
+            "fibra": "4,5g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/cereales/p/105429",
+        "titulo": "Copos de avena Gran Dia caja 500 g",
+        "descripcion": "",
+        "categorias": [
+            "Cereales"
+        ],
+        "precio_total": 0.89,
+        "valores_nutricionales_100_g": {
+            "energia": "372kcal",
+            "grasas": "7g",
+            "hidratos": "58,7g",
+            "azucares": "0,7g",
+            "proteinas": "13,5g",
+            "sal": "0,02g",
+            "fibra": "10g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/cereales/p/222746",
+        "titulo": "Muesli extra Gran Dia caja 500 g",
+        "descripcion": "",
+        "categorias": [
+            "Cereales"
+        ],
+        "precio_total": 500.0,
+        "valores_nutricionales_100_g": {
+            "energia": "465kcal",
+            "grasas": "18,6g",
+            "hidratos": "61g",
+            "azucares": "18,4g",
+            "proteinas": "9,9g",
+            "sal": "0,29g",
+            "fibra": "7,3g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/cereales/p/66956",
+        "titulo": "Cereales copos de maíz corn flakes Gran Dia caja 500 g",
+        "descripcion": "",
+        "categorias": [
+            "Cereales"
+        ],
+        "precio_total": 1.49,
+        "valores_nutricionales_100_g": {
+            "energia": "378kcal",
+            "grasas": "1,1g",
+            "hidratos": "84g",
+            "azucares": "7,1g",
+            "proteinas": "6,3g",
+            "sal": "1,8g",
+            "fibra": "6g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/cereales/p/306042",
+        "titulo": "Barritas de cereales con chocolate blanco y frutos rojos Gran Dia caja 138 g",
+        "descripcion": "",
+        "categorias": [
+            "Cereales"
+        ],
+        "precio_total": 1.68,
+        "valores_nutricionales_100_g": {
+            "energia": "400kcal",
+            "grasas": "11g",
+            "hidratos": "65g",
+            "azucares": "28g",
+            "proteinas": "5,9g",
+            "sal": "0,49g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/cereales/p/135900",
+        "titulo": "Muesli crujiente con chocolate Gran Dia caja 500 g",
+        "descripcion": "",
+        "categorias": [
+            "Cereales"
+        ],
+        "precio_total": 500.0,
+        "valores_nutricionales_100_g": {
+            "energia": "473kcal",
+            "grasas": "20g",
+            "hidratos": "60,2g",
+            "azucares": "22,6g",
+            "proteinas": "9,4g",
+            "sal": "0,26g",
+            "fibra": "7,4g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/cereales/p/37184",
+        "titulo": "Cereales rellenos con chocolate y avena Gran Dia caja 500 g",
+        "descripcion": "",
+        "categorias": [
+            "Cereales"
+        ],
+        "precio_total": 2.1,
+        "valores_nutricionales_100_g": {
+            "energia": "430kcal",
+            "grasas": "12,8g",
+            "hidratos": "68g",
+            "azucares": "32,3g",
+            "proteinas": "8,2g",
+            "sal": "0,64g",
+            "fibra": "5,2g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/cereales/p/10545",
+        "titulo": "Cereales copos de arroz y trigo integral con chocolate Gran Dia caja 300 g",
+        "descripcion": "",
+        "categorias": [
+            "Cereales"
+        ],
+        "precio_total": 1.99,
+        "valores_nutricionales_100_g": {
+            "energia": "393kcal",
+            "grasas": "5,9g",
+            "hidratos": "75,4g",
+            "azucares": "27,9g",
+            "proteinas": "7,3g",
+            "sal": "1,32g",
+            "fibra": "4,7g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/tortitas/p/166802",
+        "titulo": "Tortitas de maíz Dia Naturmundo bolsa 130 g",
+        "descripcion": "",
+        "categorias": [
+            "Tortitas"
+        ],
+        "precio_total": 1.29,
+        "valores_nutricionales_100_g": {
+            "energia": "376kcal",
+            "grasas": "2g",
+            "hidratos": "80g",
+            "azucares": "1,2g",
+            "proteinas": "8,2g",
+            "sal": "0,85g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/tortitas/p/161619",
+        "titulo": "Mini tortitas de maíz y arroz sabor jamón Dia Naturmundo bolsa 75 g",
+        "descripcion": "",
+        "categorias": [
+            "Tortitas"
+        ],
+        "precio_total": 1.39,
+        "valores_nutricionales_100_g": {
+            "energia": "449kcal",
+            "grasas": "15g",
+            "hidratos": "71g",
+            "azucares": "1,3g",
+            "proteinas": "6,5g",
+            "sal": "1,7g",
+            "fibra": "2,1g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/tortitas/p/289920",
+        "titulo": "Mini tortitas sabor campesina Dia Naturmundo bolsa 75 g",
+        "descripcion": "",
+        "categorias": [
+            "Tortitas"
+        ],
+        "precio_total": 1.39,
+        "valores_nutricionales_100_g": {
+            "energia": "447kcal",
+            "grasas": "15g",
+            "hidratos": "70g",
+            "proteinas": "6,7g",
+            "sal": "1,5g",
+            "fibra": "2,7g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/tortitas/p/247479",
+        "titulo": "Tortitas de arroz integral con chocolate negro Dia Naturmundo bolsa 130 g",
+        "descripcion": "",
+        "categorias": [
+            "Tortitas"
+        ],
+        "precio_total": 1.9,
+        "valores_nutricionales_100_g": {
+            "energia": "469kcal",
+            "grasas": "18g",
+            "hidratos": "68g",
+            "azucares": "28g",
+            "proteinas": "6,2g",
+            "sal": "0,03g",
+            "fibra": "5,1g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/tortitas/p/161620",
+        "titulo": "Mini tortitas de maíz y arroz sabor queso Dia Naturmundo bolsa 75 g",
+        "descripcion": "",
+        "categorias": [
+            "Tortitas"
+        ],
+        "precio_total": 1.39,
+        "valores_nutricionales_100_g": {
+            "energia": "446kcal",
+            "grasas": "15g",
+            "hidratos": "70g",
+            "azucares": "1g",
+            "proteinas": "6,6g",
+            "sal": "2,1g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/tortitas/p/244935",
+        "titulo": "Tortitas de arroz con chocolate blanco y frutos rojos Bicentury bolsa 132 g",
+        "descripcion": "",
+        "categorias": [
+            "Tortitas"
+        ],
+        "precio_total": 3.05,
+        "valores_nutricionales_100_g": {
+            "energia": "475kcal",
+            "grasas": "18g",
+            "hidratos": "70g",
+            "azucares": "28g",
+            "proteinas": "7,5g",
+            "sal": "0,13g",
+            "fibra": "1,6g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/tortitas/p/161622",
+        "titulo": "Tortitas de maíz con chocolate negro Dia Naturmundo bolsa 90 g",
+        "descripcion": "",
+        "categorias": [
+            "Tortitas"
+        ],
+        "precio_total": 1.5,
+        "valores_nutricionales_100_g": {
+            "energia": "450kcal",
+            "grasas": "12g",
+            "hidratos": "76g",
+            "azucares": "18g",
+            "proteinas": "7,7g",
+            "sal": "0,57g",
+            "fibra": "3,4g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/tortitas/p/61475",
+        "titulo": "Tortitas de arroz integral Dia Naturmundo bolsa 130 g",
+        "descripcion": "",
+        "categorias": [
+            "Tortitas"
+        ],
+        "precio_total": 1.29,
+        "valores_nutricionales_100_g": {
+            "energia": "389kcal",
+            "grasas": "2,1g",
+            "hidratos": "83g",
+            "azucares": "0,8g",
+            "proteinas": "8g",
+            "sal": "1,1g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/tortitas/p/161621",
+        "titulo": "Tortitas de arroz integral con chocolate blanco Dia Naturmundo bolsa 130 g",
+        "descripcion": "",
+        "categorias": [
+            "Tortitas"
+        ],
+        "precio_total": 1.99,
+        "valores_nutricionales_100_g": {
+            "energia": "481kcal",
+            "grasas": "18g",
+            "hidratos": "70g",
+            "azucares": "28g",
+            "proteinas": "7,1g",
+            "sal": "0,13g",
+            "fibra": "1,8g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/galletas-bollos-y-cereales/tortitas/p/235039",
+        "titulo": "Tortitas de maíz sabor jamón ibérico Bicentury bolsa 123.5 g",
+        "descripcion": "",
+        "categorias": [
+            "Tortitas"
+        ],
+        "precio_total": 2.45,
+        "valores_nutricionales_100_g": {
+            "energia": "443kcal",
+            "grasas": "15g",
+            "hidratos": "69g",
+            "azucares": "3,4g",
+            "proteinas": "6,9g",
+            "sal": "1,6g",
+            "fibra": "2,2g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/aperitivos-y-frutos-secos/encurtidos/p/273620",
+        "titulo": "Cóctel de encurtidos Dia Vegecampo 400 g",
+        "descripcion": "",
+        "categorias": [
+            "Encurtidos"
+        ],
+        "precio_total": 2.79,
+        "valores_nutricionales_100_g": {
+            "energia": "128kcal",
+            "grasas": "13g",
+            "hidratos": "0g",
+            "azucares": "0g",
+            "proteinas": "0,9g",
+            "sal": "250 g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/aperitivos-y-frutos-secos/encurtidos/p/292334",
+        "titulo": "Altramuces Dia Vegecampo 265 g",
+        "descripcion": "",
+        "categorias": [
+            "Encurtidos"
+        ],
+        "precio_total": 1.1,
+        "valores_nutricionales_100_g": {
+            "energia": "60kcal",
+            "grasas": "1,2g",
+            "hidratos": "3,6g",
+            "azucares": "0g",
+            "proteinas": "6,3g",
+            "sal": "250 g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/aperitivos-y-frutos-secos/encurtidos/p/72623",
+        "titulo": "Banderillas dulces Dia Vegecampo 140 g",
+        "descripcion": "",
+        "categorias": [
+            "Encurtidos"
+        ],
+        "precio_total": 1.49,
+        "valores_nutricionales_100_g": {
+            "energia": "23kcal",
+            "grasas": "1,4g",
+            "hidratos": "2,6g",
+            "azucares": "0,2g",
+            "proteinas": "1g",
+            "sal": "250 g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/aperitivos-y-frutos-secos/encurtidos/p/12576",
+        "titulo": "Cebollitas en vinagre Dia Vegecampo 180 g",
+        "descripcion": "",
+        "categorias": [
+            "Encurtidos"
+        ],
+        "precio_total": 1.55,
+        "valores_nutricionales_100_g": {
+            "energia": "22kcal",
+            "grasas": "0,4g",
+            "hidratos": "2,4g",
+            "azucares": "2,3g",
+            "proteinas": "1,2g",
+            "sal": "250 g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/aperitivos-y-frutos-secos/encurtidos/p/22472",
+        "titulo": "Pepinillos en vinagre pequeños Dia Vegecampo 180 g",
+        "descripcion": "",
+        "categorias": [
+            "Encurtidos"
+        ],
+        "precio_total": 1.21,
+        "valores_nutricionales_100_g": {
+            "energia": "11kcal",
+            "grasas": "0,1g",
+            "hidratos": "1,3g",
+            "azucares": "0,9g",
+            "proteinas": "0,6g",
+            "sal": "250 g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/aperitivos-y-frutos-secos/encurtidos/p/142050",
+        "titulo": "Pepinillos y cebollitas Dia Vegecampo 380 g",
+        "descripcion": "",
+        "categorias": [
+            "Encurtidos"
+        ],
+        "precio_total": 1.95,
+        "valores_nutricionales_100_g": {
+            "energia": "20kcal",
+            "grasas": "0,2g",
+            "hidratos": "2,5g",
+            "azucares": "1,2g",
+            "proteinas": "0,8g",
+            "sal": "250 g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/aperitivos-y-frutos-secos/encurtidos/p/129845",
+        "titulo": "Pepinillos agridulces Dia Vegecampo 360 g",
+        "descripcion": "",
+        "categorias": [
+            "Encurtidos"
+        ],
+        "precio_total": 1.6,
+        "valores_nutricionales_100_g": {
+            "energia": "36kcal",
+            "grasas": "0,2g",
+            "hidratos": "6,9g",
+            "azucares": "5,9g",
+            "proteinas": "0,9g",
+            "sal": "250 g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/aperitivos-y-frutos-secos/encurtidos/p/142059",
+        "titulo": "Banderillas picantes Dia Vegecampo 140 g",
+        "descripcion": "",
+        "categorias": [
+            "Encurtidos"
+        ],
+        "precio_total": 1.49,
+        "valores_nutricionales_100_g": {
+            "energia": "20kcal",
+            "grasas": "1g",
+            "hidratos": "2,8g",
+            "azucares": "1g",
+            "proteinas": "1,1g",
+            "sal": "250 g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/aperitivos-y-frutos-secos/encurtidos/p/172952",
+        "titulo": "Pepinillos sabor anchoa Dia Vegecampo 180 g",
+        "descripcion": "",
+        "categorias": [
+            "Encurtidos"
+        ],
+        "precio_total": 1.29,
+        "valores_nutricionales_100_g": {
+            "energia": "19kcal",
+            "grasas": "0,1g",
+            "hidratos": "2,4g",
+            "azucares": "1,6g",
+            "proteinas": "1,5g",
+            "sal": "250 g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/aperitivos-y-frutos-secos/encurtidos/p/5129",
+        "titulo": "Guindillas Dia Vegecampo 120 g",
+        "descripcion": "",
+        "categorias": [
+            "Encurtidos"
+        ],
+        "precio_total": 1.43,
+        "valores_nutricionales_100_g": {
+            "energia": "41kcal",
+            "grasas": "0,4g",
+            "hidratos": "6,4g",
+            "azucares": "0,3g",
+            "proteinas": "2,3g",
+            "sal": "250 g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/254526",
+        "titulo": "Cerveza reserva 1925 Alhambra pack 6 x 22,5 cl",
+        "descripcion": "",
+        "categorias": [
+            "Cerveza premium"
+        ],
+        "precio_total": 5.99,
+        "valores_nutricionales_100_g": {
+            "energia": "56kcal",
+            "grasas": "0g",
+            "hidratos": "4,4g",
+            "azucares": "0,3g",
+            "proteinas": "0,4g",
+            "sal": "0g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/25220",
+        "titulo": "Cerveza doble malta Voll Damm 33 cl",
+        "descripcion": "",
+        "categorias": [
+            "Cerveza premium"
+        ],
+        "precio_total": 0.99,
+        "valores_nutricionales_100_g": {
+            "energia": "66kcal",
+            "grasas": "0g",
+            "hidratos": "5,5g",
+            "azucares": "0,5g",
+            "proteinas": "0,6g",
+            "sal": "0g",
+            "fibra": "0,1g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/38148",
+        "titulo": "Cerveza reserva 1906 pack 6 x 33 cl",
+        "descripcion": "",
+        "categorias": [
+            "Cerveza premium"
+        ],
+        "precio_total": 7.15,
+        "valores_nutricionales_100_g": {
+            "energia": "54kcal",
+            "grasas": "0g",
+            "hidratos": "3,9g",
+            "azucares": "0g",
+            "proteinas": "0g",
+            "sal": "0g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/307029",
+        "titulo": "Cerveza reserva Mahou 33 cl",
+        "descripcion": "",
+        "categorias": [
+            "Cerveza premium"
+        ],
+        "precio_total": 1.25,
+        "valores_nutricionales_100_g": {
+            "energia": "57kcal",
+            "grasas": "0g",
+            "hidratos": "5,1g",
+            "azucares": "0,3g",
+            "proteinas": "0,5g",
+            "sal": "0g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-premium-y-especiales/p/125144",
+        "titulo": "Cerveza reserva 1906 33 cl",
+        "descripcion": "",
+        "categorias": [
+            "Cerveza premium"
+        ],
+        "precio_total": 1.15,
+        "valores_nutricionales_100_g": {
+            "energia": "54kcal",
+            "grasas": "0g",
+            "hidratos": "3,9g",
+            "azucares": "0g",
+            "proteinas": "0g",
+            "sal": "0g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/cervezas-vinos-y-licores/tinto-de-verano-y-sangria/p/271563",
+        "titulo": "Tinto de verano sin alcohol con limón Fiesta del Dia 1.5 L",
+        "descripcion": "",
+        "categorias": [
+            "Tinto de verano"
+        ],
+        "precio_total": 1.15,
+        "valores_nutricionales_100_g": {
+            "energia": "1kcal",
+            "grasas": "0g",
+            "hidratos": "0g",
+            "azucares": "0g",
+            "proteinas": "0g",
+            "sal": "0,04g",
+            "fibra": "2g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/cervezas-vinos-y-licores/tinto-de-verano-y-sangria/p/304872",
+        "titulo": "Tinto de verano sin alcohol y sin azúcar con limón Fiesta del Dia 330 ml",
+        "descripcion": "",
+        "categorias": [
+            "Tinto de verano"
+        ],
+        "precio_total": 0.55,
+        "valores_nutricionales_100_g": {
+            "energia": "2kcal",
+            "grasas": "0g",
+            "hidratos": "0g",
+            "azucares": "0g",
+            "proteinas": "0g",
+            "sal": "0g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/cervezas-vinos-y-licores/tinto-de-verano-y-sangria/p/83978",
+        "titulo": "Tinto de verano con limón Fiesta del Dia 1.5 L",
+        "descripcion": "",
+        "categorias": [
+            "Tinto de verano"
+        ],
+        "precio_total": 1.3,
+        "valores_nutricionales_100_g": {
+            "energia": "35kcal",
+            "grasas": "0g",
+            "hidratos": "3g",
+            "azucares": "3g",
+            "proteinas": "0g",
+            "sal": "0,04g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/cervezas-vinos-y-licores/tinto-de-verano-y-sangria/p/5962",
+        "titulo": "Sangría Fiesta del Dia 1.5 L",
+        "descripcion": "",
+        "categorias": [
+            "Tinto de verano"
+        ],
+        "precio_total": 1.79,
+        "valores_nutricionales_100_g": {
+            "energia": "68kcal",
+            "grasas": "0g",
+            "hidratos": "7g",
+            "azucares": "7g",
+            "proteinas": "0g",
+            "sal": "0g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/cervezas-vinos-y-licores/tinto-de-verano-y-sangria/p/304871",
+        "titulo": "Tinto de verano con limón Fiesta del Dia 330 ml",
+        "descripcion": "",
+        "categorias": [
+            "Tinto de verano"
+        ],
+        "precio_total": 0.55,
+        "valores_nutricionales_100_g": {
+            "energia": "47kcal",
+            "grasas": "0,2g",
+            "hidratos": "4g",
+            "azucares": "4g",
+            "proteinas": "0,4g",
+            "sal": "0g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/cervezas-vinos-y-licores/tinto-de-verano-y-sangria/p/82389",
+        "titulo": "Tinto de verano Fiesta del Dia 1.5 L",
+        "descripcion": "",
+        "categorias": [
+            "Tinto de verano"
+        ],
+        "precio_total": 1.35,
+        "valores_nutricionales_100_g": {
+            "energia": "47kcal",
+            "grasas": "0,2g",
+            "hidratos": "3,6g",
+            "azucares": "3,6g",
+            "proteinas": "0,5g",
+            "sal": "0,01g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/cervezas-vinos-y-licores/tinto-de-verano-y-sangria/p/82850",
+        "titulo": "Tinto de verano con limón La Casera 1.5 L",
+        "descripcion": "",
+        "categorias": [
+            "Tinto de verano"
+        ],
+        "precio_total": 2.49,
+        "valores_nutricionales_100_g": {
+            "energia": "24kcal",
+            "grasas": "0g",
+            "hidratos": "1,1g",
+            "azucares": "1,1g",
+            "proteinas": "0g",
+            "sal": "0,06g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/303649",
+        "titulo": "Licor crema de fresa Quetzalina 70 cl",
+        "descripcion": "",
+        "categorias": [
+            "Cremas y licores"
+        ],
+        "precio_total": 6.99,
+        "valores_nutricionales_100_g": {
+            "energia": "261kcal",
+            "grasas": "4,3g",
+            "hidratos": "31g",
+            "azucares": "28g",
+            "proteinas": "1g",
+            "sal": "0,1g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/142499",
+        "titulo": "Bebida espirituosa Gladiador 1 L",
+        "descripcion": "",
+        "categorias": [
+            "Cremas y licores"
+        ],
+        "precio_total": 5.99,
+        "valores_nutricionales_100_g": {
+            "energia": "170kcal",
+            "grasas": "0g",
+            "hidratos": "1g",
+            "azucares": "1g",
+            "proteinas": "0g",
+            "sal": "0g",
+            "fibra": "0g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/55935",
+        "titulo": "Licor de hierbas Ruavieja 70 cl",
+        "descripcion": "",
+        "categorias": [
+            "Cremas y licores"
+        ],
+        "precio_total": 9.49,
+        "valores_nutricionales_100_g": {
+            "energia": "243kcal",
+            "grasas": "0g",
+            "hidratos": "19,5g",
+            "azucares": "19,5g",
+            "proteinas": "0g",
+            "sal": "0g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/275856",
+        "titulo": "Limoncello Alvini 50 cl",
+        "descripcion": "",
+        "categorias": [
+            "Cremas y licores"
+        ],
+        "precio_total": 4.89,
+        "valores_nutricionales_100_g": {
+            "energia": "242kcal",
+            "grasas": "0g",
+            "hidratos": "26g",
+            "azucares": "26g",
+            "proteinas": "0g",
+            "sal": "0g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/cervezas-vinos-y-licores/cremas-licores-y-brandy/p/79597",
+        "titulo": "Anís dulce Del mono 70 cl",
+        "descripcion": "",
+        "categorias": [
+            "Cremas y licores"
+        ],
+        "precio_total": 8.89,
+        "valores_nutricionales_100_g": {
+            "energia": "308kcal",
+            "grasas": "0g",
+            "hidratos": "29g",
+            "azucares": "29g",
+            "proteinas": "0g",
+            "sal": "0,1g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-con-limon/p/66511P24",
+        "titulo": "Cerveza con limón Shandy pack 24 x 33 cl",
+        "descripcion": "",
+        "categorias": [
+            "Cerveza con limón"
+        ],
+        "precio_total": 19.92,
+        "valores_nutricionales_100_g": {
+            "energia": "36kcal",
+            "grasas": "0g",
+            "hidratos": "7,7g",
+            "azucares": "7,3g",
+            "proteinas": "0g",
+            "sal": "0,01g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-con-limon/p/305557",
+        "titulo": "Cerveza radler sin alcohol Dia Ramblers 33 cl",
+        "descripcion": "",
+        "categorias": [
+            "Cerveza con limón"
+        ],
+        "precio_total": 0.45,
+        "valores_nutricionales_100_g": {
+            "energia": "35kcal",
+            "grasas": "0g",
+            "hidratos": "8,5g",
+            "azucares": "6,9g",
+            "proteinas": "0,2g",
+            "sal": "0,01g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-con-limon/p/66511",
+        "titulo": "Cerveza shandy Cruzcampo 33 cl",
+        "descripcion": "",
+        "categorias": [
+            "Cerveza con limón"
+        ],
+        "precio_total": 0.83,
+        "valores_nutricionales_100_g": {
+            "energia": "36kcal",
+            "grasas": "0g",
+            "hidratos": "7,7g",
+            "azucares": "7,3g",
+            "proteinas": "0g",
+            "sal": "0,01g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-con-limon/p/167088",
+        "titulo": "Cerveza radler Amstel 33 cl",
+        "descripcion": "",
+        "categorias": [
+            "Cerveza con limón"
+        ],
+        "precio_total": 33.0,
+        "valores_nutricionales_100_g": {
+            "energia": "41kcal",
+            "grasas": "0g",
+            "hidratos": "7,5g",
+            "azucares": "6,3g",
+            "proteinas": "0g",
+            "sal": "0,01g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-con-limon/p/81852",
+        "titulo": "Cerveza shandy sin alcohol Dia Ramblers 33 cl",
+        "descripcion": "",
+        "categorias": [
+            "Cerveza con limón"
+        ],
+        "precio_total": 0.36,
+        "valores_nutricionales_100_g": {
+            "energia": "12kcal",
+            "grasas": "0,1g",
+            "hidratos": "2,2g",
+            "azucares": "0,5g",
+            "proteinas": "0,2g",
+            "sal": "0,01g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-con-limon/p/81852P12",
+        "titulo": "Cerveza shandy sin alcohol Dia Ramblers pack 12 x 33 cl",
+        "descripcion": "",
+        "categorias": [
+            "Cerveza con limón"
+        ],
+        "precio_total": 4.32,
+        "valores_nutricionales_100_g": {
+            "energia": "12kcal",
+            "grasas": "0,1g",
+            "hidratos": "2,2g",
+            "azucares": "0,5g",
+            "proteinas": "0,2g",
+            "sal": "0,01g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-con-limon/p/6285P8",
+        "titulo": "Cerveza con limón Mahou Mixta pack 8 x 33 cl",
+        "descripcion": "",
+        "categorias": [
+            "Cerveza con limón"
+        ],
+        "precio_total": 6.8,
+        "valores_nutricionales_100_g": {
+            "energia": "29kcal",
+            "grasas": "0g",
+            "hidratos": "6g",
+            "azucares": "5g",
+            "proteinas": "0g",
+            "sal": "0,02g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas-con-limon/p/248453",
+        "titulo": "Cerveza radler sin alcohol Amstel 33 cl",
+        "descripcion": "",
+        "categorias": [
+            "Cerveza con limón"
+        ],
+        "precio_total": 0.79,
+        "valores_nutricionales_100_g": {
+            "energia": "30kcal",
+            "grasas": "0g",
+            "hidratos": "7,5g",
+            "azucares": "6,5g",
+            "proteinas": "0g",
+            "sal": "0,01g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/271641",
+        "titulo": "Anacardos al natural Dia Naturmundo 200 g",
+        "descripcion": "",
+        "categorias": [
+            "Frutos secos"
+        ],
+        "precio_total": 2.7,
+        "valores_nutricionales_100_g": {
+            "energia": "625kcal",
+            "grasas": "46g",
+            "hidratos": "30g",
+            "azucares": "6g",
+            "proteinas": "18g",
+            "sal": "250 g",
+            "fibra": "3g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/271642",
+        "titulo": "Pistachos tostados con sal Dia Naturmundo 250 g",
+        "descripcion": "",
+        "categorias": [
+            "Frutos secos"
+        ],
+        "precio_total": 3.65,
+        "valores_nutricionales_100_g": {
+            "sal": "250 g",
+            "energia": "605kcal",
+            "grasas": "49,8g",
+            "hidratos": "9,4g",
+            "azucares": "6,2g",
+            "proteinas": "24,9g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/143041",
+        "titulo": "Pipas gigantes aguasal Dia Snack Maniac 200 g",
+        "descripcion": "",
+        "categorias": [
+            "Frutos secos"
+        ],
+        "precio_total": 1.2,
+        "valores_nutricionales_100_g": {
+            "sal": "250 g",
+            "energia": "636kcal",
+            "grasas": "54,4g",
+            "hidratos": "4,4g",
+            "azucares": "2,7g",
+            "proteinas": "27,9g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/162083",
+        "titulo": "Pipas gigantes con sal Dia Snack Maniac 200 g",
+        "descripcion": "",
+        "categorias": [
+            "Frutos secos"
+        ],
+        "precio_total": 1.2,
+        "valores_nutricionales_100_g": {
+            "sal": "250 g",
+            "energia": "636kcal",
+            "grasas": "54,4g",
+            "hidratos": "4,4g",
+            "azucares": "2,7g",
+            "proteinas": "27,9g",
+            "fibra": "9,5g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/309779",
+        "titulo": "Nueces troceadas Dia Naturmundo 150 g",
+        "descripcion": "",
+        "categorias": [
+            "Frutos secos"
+        ],
+        "precio_total": 1.8,
+        "valores_nutricionales_100_g": {
+            "energia": "716kcal",
+            "grasas": "65g",
+            "hidratos": "14g",
+            "azucares": "3g",
+            "proteinas": "15g",
+            "sal": "250 g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/298912",
+        "titulo": "Cacahuetes tostados sin sal añadida Dia Naturmundo 200 g",
+        "descripcion": "",
+        "categorias": [
+            "Frutos secos"
+        ],
+        "precio_total": 1.15,
+        "valores_nutricionales_100_g": {
+            "sal": "250 g",
+            "energia": "618kcal",
+            "grasas": "52g",
+            "hidratos": "7,8g",
+            "azucares": "3,5g",
+            "proteinas": "26g",
+            "fibra": "7,5g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/214775",
+        "titulo": "Nueces peladas al natural Dia Naturmundo 200 g",
+        "descripcion": "",
+        "categorias": [
+            "Frutos secos"
+        ],
+        "precio_total": 2.6,
+        "valores_nutricionales_100_g": {
+            "energia": "674kcal",
+            "grasas": "62,4g",
+            "hidratos": "3,8g",
+            "azucares": "1,8g",
+            "proteinas": "19,9g",
+            "sal": "250 g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/aperitivos-y-frutos-secos/mix-de-frutos-secos/p/305210",
+        "titulo": "Mix de frutos secos naturales Dia Naturmundo 200 g",
+        "descripcion": "",
+        "categorias": [
+            "Frutos secos"
+        ],
+        "precio_total": 2.6,
+        "valores_nutricionales_100_g": {
+            "energia": "647kcal",
+            "grasas": "58,6g",
+            "hidratos": "9,9g",
+            "azucares": "4,3g",
+            "proteinas": "16,5g",
+            "sal": "250 g",
+            "fibra": "6,7g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/222910",
+        "titulo": "Almendras al natural con piel Dia Naturmundo 200 g",
+        "descripcion": "",
+        "categorias": [
+            "Frutos secos"
+        ],
+        "precio_total": 2.4,
+        "valores_nutricionales_100_g": {
+            "energia": "595kcal",
+            "grasas": "49,9g",
+            "hidratos": "9g",
+            "azucares": "3,8g",
+            "proteinas": "21,2g",
+            "sal": "250 g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/aperitivos-y-frutos-secos/frutos-secos/p/23066",
+        "titulo": "Cacahuete frito salado Dia Naturmundo 250 g",
+        "descripcion": "",
+        "categorias": [
+            "Frutos secos"
+        ],
+        "precio_total": 1.0,
+        "valores_nutricionales_100_g": {
+            "sal": "200 g",
+            "energia": "603kcal",
+            "grasas": "49g",
+            "hidratos": "9,5g",
+            "azucares": "6,5g",
+            "proteinas": "26,4g",
+            "fibra": "9,3g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/4853",
+        "titulo": "Ketchup Dia Salseo 560 g",
+        "descripcion": "",
+        "categorias": [
+            "Salsas"
+        ],
+        "precio_total": 1.08,
+        "valores_nutricionales_100_g": {
+            "sal": "350 g",
+            "energia": "96kcal",
+            "grasas": "0,5g",
+            "hidratos": "22g",
+            "azucares": "19,5g",
+            "proteinas": "1,3g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/56586",
+        "titulo": "Mostaza Dia Salseo 330 g",
+        "descripcion": "",
+        "categorias": [
+            "Salsas"
+        ],
+        "precio_total": 1.15,
+        "valores_nutricionales_100_g": {
+            "sal": "350 g",
+            "energia": "102kcal",
+            "grasas": "4,1g",
+            "hidratos": "10,8g",
+            "azucares": "8,2g",
+            "proteinas": "4,2g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/209164",
+        "titulo": "Mayonesa Dia Salseo 500 ml",
+        "descripcion": "",
+        "categorias": [
+            "Salsas"
+        ],
+        "precio_total": 1.59,
+        "valores_nutricionales_100_g": {
+            "energia": "608kcal",
+            "grasas": "66g",
+            "hidratos": "2,7g",
+            "azucares": "1,3g",
+            "proteinas": "0,8g",
+            "sal": "350 g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/19441",
+        "titulo": "Mayonesa Dia Salseo 300 ml",
+        "descripcion": "",
+        "categorias": [
+            "Salsas"
+        ],
+        "precio_total": 1.29,
+        "valores_nutricionales_100_g": {
+            "energia": "606kcal",
+            "grasas": "66g",
+            "hidratos": "1,4g",
+            "azucares": "1,3g",
+            "proteinas": "1,1g",
+            "sal": "350 g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/49608",
+        "titulo": "Ketchup Dia Salseo 340 g",
+        "descripcion": "",
+        "categorias": [
+            "Salsas"
+        ],
+        "precio_total": 0.99,
+        "valores_nutricionales_100_g": {
+            "sal": "350 g",
+            "energia": "96kcal",
+            "grasas": "0,5g",
+            "hidratos": "22g",
+            "azucares": "19,5g",
+            "proteinas": "1,3g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/aceites-salsas-y-especias/ketchup-mayonesa-y-mostaza/p/53720",
+        "titulo": "Mayonesa Dia Salseo 450 ml",
+        "descripcion": "",
+        "categorias": [
+            "Salsas"
+        ],
+        "precio_total": 1.39,
+        "valores_nutricionales_100_g": {
+            "energia": "608kcal",
+            "grasas": "66g",
+            "hidratos": "2,7g",
+            "azucares": "1,3g",
+            "proteinas": "0,8g",
+            "sal": "350 g"
+        },
+        "origen": "dia"
+    },
+    {
+        "url": "https://www.dia.es/aceites-salsas-y-especias/salsas-especiales-y-picantes/p/300739",
+        "titulo": "Salsa mayo sriracha Dia Salseo 300 ml",
+        "descripcion": "",
+        "categorias": [
+            "Salsas"
+        ],
+        "precio_total": 1.69,
+        "valores_nutricionales_100_g": {
+            "energia": "416kcal",
+            "grasas": "40,7g",
+            "hidratos": "11,4g",
+            "azucares": "8,6g",
+            "proteinas": "0,8g",
+            "sal": "350 g"
+        },
+        "origen": "dia"
+    }
+]
